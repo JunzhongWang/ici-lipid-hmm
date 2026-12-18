@@ -1,0 +1,293 @@
+{
+  "verify": [
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "step4_auc_base": 0.67,
+      "step3_auc_base": 0.67,
+      "match": true
+    },
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "module": "A",
+      "step4": {
+        "auc": 0.679,
+        "nri": 0.091,
+        "idi": 0.0213
+      },
+      "step3": {
+        "auc": 0.679,
+        "nri": 0.091,
+        "idi": 0.0213
+      },
+      "match": true
+    },
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "module": "B1",
+      "step4": {
+        "auc": 0.671,
+        "nri": 0.169,
+        "idi": 0.0086
+      },
+      "step3": {
+        "auc": 0.671,
+        "nri": 0.169,
+        "idi": 0.0086
+      },
+      "match": true
+    },
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "module": "B2",
+      "step4": {
+        "auc": 0.705,
+        "nri": 0.013,
+        "idi": 0.0657
+      },
+      "step3": {
+        "auc": 0.705,
+        "nri": 0.013,
+        "idi": 0.0657
+      },
+      "match": true
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "step4_auc_base": 0.614,
+      "step3_auc_base": 0.614,
+      "match": true
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "module": "A",
+      "step4": {
+        "auc": 0.625,
+        "nri": 0.019,
+        "idi": 0.0129
+      },
+      "step3": {
+        "auc": 0.625,
+        "nri": 0.019,
+        "idi": 0.0129
+      },
+      "match": true
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "module": "B1",
+      "step4": {
+        "auc": 0.616,
+        "nri": -0.226,
+        "idi": 0.0058
+      },
+      "step3": {
+        "auc": 0.616,
+        "nri": -0.226,
+        "idi": 0.0058
+      },
+      "match": true
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "module": "B2",
+      "step4": {
+        "auc": 0.633,
+        "nri": -0.075,
+        "idi": 0.0281
+      },
+      "step3": {
+        "auc": 0.633,
+        "nri": -0.075,
+        "idi": 0.0281
+      },
+      "match": true
+    }
+  ],
+  "all_match": true,
+  "nri_idi_definition": "step3 同款: category-free NRI by direction (cutoff 定义但未用); IDI=mean|p_new-p_base|",
+  "scope": "secondary/exploratory, genetic-potential only, hypothesis-generating; R=26, CI 宽, 不夸大",
+  "env": {
+    "numpy": "1.26.4",
+    "sklearn": "1.4.2"
+  },
+  "results": [
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "n": 77,
+      "n_R": 26,
+      "n_NR": 51,
+      "B": 1000,
+      "seed": 0,
+      "stratified": true,
+      "modules": {
+        "A": {
+          "point": {
+            "auc": 0.679,
+            "auc_delta": 0.009,
+            "nri": 0.091,
+            "idi": 0.0213
+          },
+          "ci95": {
+            "nri": [
+              -0.0909,
+              0.3506
+            ],
+            "idi": [
+              0.0017,
+              0.1022
+            ],
+            "auc_delta": [
+              -0.0173,
+              0.1139
+            ]
+          },
+          "frac_nri_pos": 0.855,
+          "frac_nri_neg": 0.145,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "B1": {
+          "point": {
+            "auc": 0.671,
+            "auc_delta": 0.001,
+            "nri": 0.169,
+            "idi": 0.0086
+          },
+          "ci95": {
+            "nri": [
+              -0.2987,
+              0.4286
+            ],
+            "idi": [
+              0.001,
+              0.1103
+            ],
+            "auc_delta": [
+              -0.0166,
+              0.1139
+            ]
+          },
+          "frac_nri_pos": 0.708,
+          "frac_nri_neg": 0.292,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "B2": {
+          "point": {
+            "auc": 0.705,
+            "auc_delta": 0.035,
+            "nri": 0.013,
+            "idi": 0.0657
+          },
+          "ci95": {
+            "nri": [
+              -0.1948,
+              0.3506
+            ],
+            "idi": [
+              0.0055,
+              0.1366
+            ],
+            "auc_delta": [
+              -0.0151,
+              0.1418
+            ]
+          },
+          "frac_nri_pos": 0.629,
+          "frac_nri_neg": 0.371,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        }
+      }
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "n": 106,
+      "n_R": 26,
+      "n_NR": 80,
+      "B": 1000,
+      "seed": 0,
+      "stratified": true,
+      "modules": {
+        "A": {
+          "point": {
+            "auc": 0.625,
+            "auc_delta": 0.011,
+            "nri": 0.019,
+            "idi": 0.0129
+          },
+          "ci95": {
+            "nri": [
+              -0.0943,
+              0.2642
+            ],
+            "idi": [
+              0.0012,
+              0.0729
+            ],
+            "auc_delta": [
+              -0.025,
+              0.0991
+            ]
+          },
+          "frac_nri_pos": 0.734,
+          "frac_nri_neg": 0.201,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "B1": {
+          "point": {
+            "auc": 0.616,
+            "auc_delta": 0.002,
+            "nri": -0.226,
+            "idi": 0.0058
+          },
+          "ci95": {
+            "nri": [
+              -0.3585,
+              0.4528
+            ],
+            "idi": [
+              0.0006,
+              0.0459
+            ],
+            "auc_delta": [
+              -0.0289,
+              0.0967
+            ]
+          },
+          "frac_nri_pos": 0.387,
+          "frac_nri_neg": 0.595,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "B2": {
+          "point": {
+            "auc": 0.633,
+            "auc_delta": 0.019,
+            "nri": -0.075,
+            "idi": 0.0281
+          },
+          "ci95": {
+            "nri": [
+              -0.1698,
+              0.3019
+            ],
+            "idi": [
+              0.0011,
+              0.0913
+            ],
+            "auc_delta": [
+              -0.0245,
+              0.1255
+            ]
+          },
+          "frac_nri_pos": 0.608,
+          "frac_nri_neg": 0.338,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        }
+      }
+    }
+  ]
+}

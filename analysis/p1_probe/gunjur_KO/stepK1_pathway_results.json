@@ -1,0 +1,552 @@
+{
+  "layer": "KO category-level (KEGG BRITE top-level functional categories, genome->strain abundance projection, per-category log1p CPM PCA PC1)",
+  "n_genomes": 3283,
+  "n_KOs": 7660,
+  "n_strains_with_KO": 1397,
+  "n_samples_projected": 106,
+  "n_modeling_records": 106,
+  "brite_sha256": "cdcd55859f640608e4f0c367deb306057727531e917524ea7fb435f372abc468",
+  "categories": {
+    "Metabolism": {
+      "code": "09100",
+      "ko_count": 2624,
+      "pc1_explained_var": 0.1572,
+      "role": "primary"
+    },
+    "Genetic_Info_Processing": {
+      "code": "09120",
+      "ko_count": 400,
+      "pc1_explained_var": 0.2509,
+      "role": "primary"
+    },
+    "Environmental_Info_Processing": {
+      "code": "09130",
+      "ko_count": 1031,
+      "pc1_explained_var": 0.2188,
+      "role": "primary"
+    },
+    "Cellular_Processes": {
+      "code": "09140",
+      "ko_count": 560,
+      "pc1_explained_var": 0.1921,
+      "role": "primary"
+    },
+    "Organismal_Systems": {
+      "code": "09150",
+      "ko_count": 181,
+      "pc1_explained_var": 0.1336,
+      "role": "sensitivity"
+    },
+    "Human_Diseases": {
+      "code": "09160",
+      "ko_count": 411,
+      "pc1_explained_var": 0.1306,
+      "role": "sensitivity"
+    }
+  },
+  "baseline": "ALB+LDH+NLR",
+  "primary_label": "paper (SD excluded, R26/NR51)",
+  "sensitivity_label": "§13.6 (SD into NR, R26/NR80)",
+  "scope": "secondary/exploratory, KO genetic potential, hypothesis-generating, R=26",
+  "nri_idi_definition": "与 HMM/taxonomy/KO整体 层逐字一致: category-free by direction; IDI=mean|p_new-p_base|",
+  "multiple_comparison": "6 个预设功能大类(非数据驱动), 与 taxonomy 4 粒度/HMM 3 模块同性质; exploratory, 不宣称单通路显著, 无 FDR 阳性主张",
+  "results": [
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "n": 77,
+      "n_R": 26,
+      "n_NR": 51,
+      "auc_base": 0.67,
+      "modules": {
+        "score_Metabolism": {
+          "auc": 0.674,
+          "auc_delta": 0.004,
+          "nri": -0.065,
+          "idi": 0.0264,
+          "nri_up": 36,
+          "nri_down": 41
+        },
+        "score_Genetic_Info_Processing": {
+          "auc": 0.672,
+          "auc_delta": 0.002,
+          "nri": -0.143,
+          "idi": 0.0006,
+          "nri_up": 33,
+          "nri_down": 44
+        },
+        "score_Environmental_Info_Processing": {
+          "auc": 0.699,
+          "auc_delta": 0.029,
+          "nri": 0.091,
+          "idi": 0.0451,
+          "nri_up": 42,
+          "nri_down": 35
+        },
+        "score_Cellular_Processes": {
+          "auc": 0.691,
+          "auc_delta": 0.02,
+          "nri": 0.039,
+          "idi": 0.0404,
+          "nri_up": 40,
+          "nri_down": 37
+        },
+        "score_Organismal_Systems": {
+          "auc": 0.686,
+          "auc_delta": 0.015,
+          "nri": 0.065,
+          "idi": 0.0352,
+          "nri_up": 41,
+          "nri_down": 36
+        },
+        "score_Human_Diseases": {
+          "auc": 0.656,
+          "auc_delta": -0.014,
+          "nri": 0.013,
+          "idi": 0.0205,
+          "nri_up": 39,
+          "nri_down": 38
+        }
+      }
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "n": 106,
+      "n_R": 26,
+      "n_NR": 80,
+      "auc_base": 0.614,
+      "modules": {
+        "score_Metabolism": {
+          "auc": 0.619,
+          "auc_delta": 0.005,
+          "nri": -0.075,
+          "idi": 0.0183,
+          "nri_up": 49,
+          "nri_down": 57
+        },
+        "score_Genetic_Info_Processing": {
+          "auc": 0.608,
+          "auc_delta": -0.006,
+          "nri": -0.208,
+          "idi": 0.0123,
+          "nri_up": 42,
+          "nri_down": 64
+        },
+        "score_Environmental_Info_Processing": {
+          "auc": 0.633,
+          "auc_delta": 0.019,
+          "nri": 0.0,
+          "idi": 0.0276,
+          "nri_up": 53,
+          "nri_down": 53
+        },
+        "score_Cellular_Processes": {
+          "auc": 0.628,
+          "auc_delta": 0.014,
+          "nri": 0.0,
+          "idi": 0.0251,
+          "nri_up": 53,
+          "nri_down": 53
+        },
+        "score_Organismal_Systems": {
+          "auc": 0.615,
+          "auc_delta": 0.001,
+          "nri": 0.057,
+          "idi": 0.0032,
+          "nri_up": 56,
+          "nri_down": 50
+        },
+        "score_Human_Diseases": {
+          "auc": 0.607,
+          "auc_delta": -0.007,
+          "nri": 0.038,
+          "idi": 0.018,
+          "nri_up": 55,
+          "nri_down": 51
+        }
+      }
+    }
+  ],
+  "verify": [
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "feature": "score_Metabolism",
+      "boot_point": -0.065,
+      "exact_point": -0.065
+    },
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "feature": "score_Genetic_Info_Processing",
+      "boot_point": -0.143,
+      "exact_point": -0.143
+    },
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "feature": "score_Environmental_Info_Processing",
+      "boot_point": 0.091,
+      "exact_point": 0.091
+    },
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "feature": "score_Cellular_Processes",
+      "boot_point": 0.039,
+      "exact_point": 0.039
+    },
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "feature": "score_Organismal_Systems",
+      "boot_point": 0.065,
+      "exact_point": 0.065
+    },
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "feature": "score_Human_Diseases",
+      "boot_point": 0.013,
+      "exact_point": 0.013
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "feature": "score_Metabolism",
+      "boot_point": -0.075,
+      "exact_point": -0.075
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "feature": "score_Genetic_Info_Processing",
+      "boot_point": -0.208,
+      "exact_point": -0.208
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "feature": "score_Environmental_Info_Processing",
+      "boot_point": 0.0,
+      "exact_point": 0.0
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "feature": "score_Cellular_Processes",
+      "boot_point": 0.0,
+      "exact_point": 0.0
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "feature": "score_Organismal_Systems",
+      "boot_point": 0.057,
+      "exact_point": 0.057
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "feature": "score_Human_Diseases",
+      "boot_point": 0.038,
+      "exact_point": 0.038
+    }
+  ],
+  "all_match": true,
+  "bootstrap": [
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "n": 77,
+      "B": 1000,
+      "seed": 0,
+      "stratified": true,
+      "modules": {
+        "score_Metabolism": {
+          "point": {
+            "auc": 0.674,
+            "nri": -0.065,
+            "idi": 0.0264
+          },
+          "ci95": {
+            "nri": [
+              -0.1688,
+              0.3247
+            ],
+            "idi": [
+              0.0018,
+              0.0973
+            ],
+            "auc_delta": [
+              -0.0151,
+              0.1154
+            ]
+          },
+          "frac_nri_pos": 0.671,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "score_Genetic_Info_Processing": {
+          "point": {
+            "auc": 0.672,
+            "nri": -0.143,
+            "idi": 0.0006
+          },
+          "ci95": {
+            "nri": [
+              -0.1695,
+              0.3506
+            ],
+            "idi": [
+              0.0012,
+              0.0882
+            ],
+            "auc_delta": [
+              -0.0158,
+              0.092
+            ]
+          },
+          "frac_nri_pos": 0.679,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "score_Environmental_Info_Processing": {
+          "point": {
+            "auc": 0.699,
+            "nri": 0.091,
+            "idi": 0.0451
+          },
+          "ci95": {
+            "nri": [
+              -0.0916,
+              0.3506
+            ],
+            "idi": [
+              0.0025,
+              0.1235
+            ],
+            "auc_delta": [
+              -0.0106,
+              0.1305
+            ]
+          },
+          "frac_nri_pos": 0.841,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "score_Cellular_Processes": {
+          "point": {
+            "auc": 0.691,
+            "nri": 0.039,
+            "idi": 0.0404
+          },
+          "ci95": {
+            "nri": [
+              -0.1169,
+              0.3766
+            ],
+            "idi": [
+              0.002,
+              0.1211
+            ],
+            "auc_delta": [
+              -0.0151,
+              0.1388
+            ]
+          },
+          "frac_nri_pos": 0.803,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "score_Organismal_Systems": {
+          "point": {
+            "auc": 0.686,
+            "nri": 0.065,
+            "idi": 0.0352
+          },
+          "ci95": {
+            "nri": [
+              -0.1429,
+              0.3247
+            ],
+            "idi": [
+              0.0016,
+              0.102
+            ],
+            "auc_delta": [
+              -0.0143,
+              0.1019
+            ]
+          },
+          "frac_nri_pos": 0.78,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "score_Human_Diseases": {
+          "point": {
+            "auc": 0.656,
+            "nri": 0.013,
+            "idi": 0.0205
+          },
+          "ci95": {
+            "nri": [
+              -0.1429,
+              0.2987
+            ],
+            "idi": [
+              0.002,
+              0.0942
+            ],
+            "auc_delta": [
+              -0.0219,
+              0.1003
+            ]
+          },
+          "frac_nri_pos": 0.719,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        }
+      }
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "n": 106,
+      "B": 1000,
+      "seed": 0,
+      "stratified": true,
+      "modules": {
+        "score_Metabolism": {
+          "point": {
+            "auc": 0.619,
+            "nri": -0.075,
+            "idi": 0.0183
+          },
+          "ci95": {
+            "nri": [
+              -0.1509,
+              0.2453
+            ],
+            "idi": [
+              0.0013,
+              0.0689
+            ],
+            "auc_delta": [
+              -0.0202,
+              0.0933
+            ]
+          },
+          "frac_nri_pos": 0.607,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "score_Genetic_Info_Processing": {
+          "point": {
+            "auc": 0.608,
+            "nri": -0.208,
+            "idi": 0.0123
+          },
+          "ci95": {
+            "nri": [
+              -0.283,
+              0.3774
+            ],
+            "idi": [
+              0.0013,
+              0.0672
+            ],
+            "auc_delta": [
+              -0.0241,
+              0.0851
+            ]
+          },
+          "frac_nri_pos": 0.403,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "score_Environmental_Info_Processing": {
+          "point": {
+            "auc": 0.633,
+            "nri": 0.0,
+            "idi": 0.0276
+          },
+          "ci95": {
+            "nri": [
+              -0.1132,
+              0.2264
+            ],
+            "idi": [
+              0.0017,
+              0.0846
+            ],
+            "auc_delta": [
+              -0.0197,
+              0.1264
+            ]
+          },
+          "frac_nri_pos": 0.699,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "score_Cellular_Processes": {
+          "point": {
+            "auc": 0.628,
+            "nri": 0.0,
+            "idi": 0.0251
+          },
+          "ci95": {
+            "nri": [
+              -0.1321,
+              0.2453
+            ],
+            "idi": [
+              0.0014,
+              0.0773
+            ],
+            "auc_delta": [
+              -0.0183,
+              0.1024
+            ]
+          },
+          "frac_nri_pos": 0.678,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "score_Organismal_Systems": {
+          "point": {
+            "auc": 0.615,
+            "nri": 0.057,
+            "idi": 0.0032
+          },
+          "ci95": {
+            "nri": [
+              -0.1698,
+              0.3208
+            ],
+            "idi": [
+              0.0006,
+              0.0655
+            ],
+            "auc_delta": [
+              -0.025,
+              0.1015
+            ]
+          },
+          "frac_nri_pos": 0.656,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "score_Human_Diseases": {
+          "point": {
+            "auc": 0.607,
+            "nri": 0.038,
+            "idi": 0.018
+          },
+          "ci95": {
+            "nri": [
+              -0.1132,
+              0.2453
+            ],
+            "idi": [
+              0.0008,
+              0.0727
+            ],
+            "auc_delta": [
+              -0.0274,
+              0.0942
+            ]
+          },
+          "frac_nri_pos": 0.716,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        }
+      }
+    }
+  ]
+}

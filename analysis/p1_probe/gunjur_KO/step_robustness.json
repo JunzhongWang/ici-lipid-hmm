@@ -1,0 +1,518 @@
+{
+  "script": "step_robustness.py",
+  "scope": "secondary/exploratory, genetic potential, hypothesis-generating, R=26; negative-control + label-permutation falsification",
+  "baseline": "ALB+LDH+NLR",
+  "nri_idi_definition": "category-free by direction; IDI=mean|dp|; cutoff=0.20",
+  "cohorts": [
+    "paper_SD_excluded_MAIN",
+    "s13_6_SD_into_NR_SENSITIVITY"
+  ],
+  "features": [
+    "F_family",
+    "G_genus",
+    "S_species",
+    "T_strain",
+    "ESLP_A",
+    "ESLP_B1",
+    "ESLP_B2",
+    "score_KO",
+    "NEG_D",
+    "RAND_3"
+  ],
+  "module_defs": {
+    "A": [
+      "12ahsdh_final",
+      "12bhsdh_final",
+      "3ahsdh_nadh_final",
+      "3ahsdh_nadph_final",
+      "3ahsdh_steroid_final",
+      "3bhsdh_nadh_final",
+      "3bhsdh_nadph_final",
+      "7ahsdh_nadh_final",
+      "7ahsdh_nadh_nonsteroidal_final",
+      "7ahsdh_nadph_final",
+      "7bhsdh_final",
+      "BSH_g_final",
+      "BSH_t_final",
+      "BaiA1_final",
+      "BaiA2_final",
+      "BaiB_final",
+      "BaiCD_final",
+      "BaiE_final",
+      "BaiF_final",
+      "BaiG_final",
+      "BaiH_final",
+      "BaiI_final",
+      "BaiK_final",
+      "BaiN_final"
+    ],
+    "B1": [
+      "BtSULT",
+      "cysC",
+      "cysD"
+    ],
+    "B2": [
+      "HsaA",
+      "HsaD",
+      "HsaE",
+      "HsaF",
+      "HsaG",
+      "KshA",
+      "cypC",
+      "kstD"
+    ],
+    "NEG_D": [
+      "cutC",
+      "cutD",
+      "gadA",
+      "menA",
+      "menB",
+      "menC",
+      "menE",
+      "mqnC",
+      "nqrE",
+      "nqrF",
+      "nqr_j1",
+      "nqr_j2",
+      "nqr_j3",
+      "nqr_j4",
+      "nuoH",
+      "nuoK",
+      "nuoL",
+      "nuo_j1",
+      "nuo_j10",
+      "nuo_j11",
+      "nuo_j2",
+      "nuo_j5",
+      "nuo_j6",
+      "nuo_j8",
+      "nuo_j9",
+      "ribE",
+      "sdhA",
+      "tpiA"
+    ],
+    "RAND_3": [
+      "fakA",
+      "fadE",
+      "glpD"
+    ]
+  },
+  "projection_stats": {
+    "family_strains": 1397,
+    "family_genomes_matched": 1397,
+    "ko_strains": 1397,
+    "ko_genomes_matched": 1397,
+    "ko_pc1_explained_var": 0.1804
+  },
+  "quality_gate": {
+    "all_match": true,
+    "verify": [
+      {
+        "cohort": "paper_SD_excluded_MAIN",
+        "feature": "ESLP_A",
+        "recomputed": 0.091,
+        "reported": 0.091,
+        "match": true
+      },
+      {
+        "cohort": "paper_SD_excluded_MAIN",
+        "feature": "ESLP_B1",
+        "recomputed": 0.169,
+        "reported": 0.169,
+        "match": true
+      },
+      {
+        "cohort": "paper_SD_excluded_MAIN",
+        "feature": "ESLP_B2",
+        "recomputed": 0.013,
+        "reported": 0.013,
+        "match": true
+      },
+      {
+        "cohort": "paper_SD_excluded_MAIN",
+        "feature": "score_KO",
+        "recomputed": 0.091,
+        "reported": 0.091,
+        "match": true
+      },
+      {
+        "cohort": "paper_SD_excluded_MAIN",
+        "feature": "F_family",
+        "recomputed": 0.221,
+        "reported": 0.221,
+        "match": true
+      },
+      {
+        "cohort": "paper_SD_excluded_MAIN",
+        "feature": "G_genus",
+        "recomputed": 0.299,
+        "reported": 0.299,
+        "match": true
+      },
+      {
+        "cohort": "paper_SD_excluded_MAIN",
+        "feature": "S_species",
+        "recomputed": 0.273,
+        "reported": 0.273,
+        "match": true
+      },
+      {
+        "cohort": "paper_SD_excluded_MAIN",
+        "feature": "T_strain",
+        "recomputed": 0.273,
+        "reported": 0.273,
+        "match": true
+      },
+      {
+        "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+        "feature": "ESLP_A",
+        "recomputed": 0.019,
+        "reported": 0.019,
+        "match": true
+      },
+      {
+        "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+        "feature": "ESLP_B1",
+        "recomputed": -0.226,
+        "reported": -0.226,
+        "match": true
+      },
+      {
+        "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+        "feature": "ESLP_B2",
+        "recomputed": -0.075,
+        "reported": -0.075,
+        "match": true
+      },
+      {
+        "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+        "feature": "score_KO",
+        "recomputed": 0.0,
+        "reported": 0.0,
+        "match": true
+      },
+      {
+        "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+        "feature": "F_family",
+        "recomputed": 0.226,
+        "reported": 0.226,
+        "match": true
+      },
+      {
+        "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+        "feature": "G_genus",
+        "recomputed": 0.283,
+        "reported": 0.283,
+        "match": true
+      },
+      {
+        "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+        "feature": "S_species",
+        "recomputed": 0.283,
+        "reported": 0.283,
+        "match": true
+      },
+      {
+        "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+        "feature": "T_strain",
+        "recomputed": 0.302,
+        "reported": 0.302,
+        "match": true
+      }
+    ]
+  },
+  "observed_nri": {
+    "paper_SD_excluded_MAIN": {
+      "F_family": 0.221,
+      "G_genus": 0.299,
+      "S_species": 0.273,
+      "T_strain": 0.273,
+      "ESLP_A": 0.091,
+      "ESLP_B1": 0.169,
+      "ESLP_B2": 0.013,
+      "score_KO": 0.091,
+      "NEG_D": 0.117,
+      "RAND_3": 0.195
+    },
+    "s13_6_SD_into_NR_SENSITIVITY": {
+      "F_family": 0.226,
+      "G_genus": 0.283,
+      "S_species": 0.283,
+      "T_strain": 0.302,
+      "ESLP_A": 0.019,
+      "ESLP_B1": -0.226,
+      "ESLP_B2": -0.075,
+      "score_KO": 0.0,
+      "NEG_D": -0.075,
+      "RAND_3": 0.075
+    }
+  },
+  "permutation": [
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "n": 77,
+      "B_perm": 20,
+      "seed": 0,
+      "stratified_by": "histology",
+      "features": {
+        "F_family": {
+          "obs_nri": 0.221,
+          "null_mean": 0.0442,
+          "null_sd": 0.1025,
+          "null_q025": -0.0909,
+          "null_q975": 0.1961,
+          "null_abs_p95": 0.1714,
+          "emp_p_two_sided": 0.0476,
+          "n_perm_ok": 20
+        },
+        "G_genus": {
+          "obs_nri": 0.299,
+          "null_mean": 0.0675,
+          "null_sd": 0.0677,
+          "null_q025": -0.0526,
+          "null_q975": 0.1838,
+          "null_abs_p95": 0.1468,
+          "emp_p_two_sided": 0.0476,
+          "n_perm_ok": 20
+        },
+        "S_species": {
+          "obs_nri": 0.273,
+          "null_mean": 0.0519,
+          "null_sd": 0.0764,
+          "null_q025": -0.0526,
+          "null_q975": 0.1961,
+          "null_abs_p95": 0.1714,
+          "emp_p_two_sided": 0.0476,
+          "n_perm_ok": 20
+        },
+        "T_strain": {
+          "obs_nri": 0.273,
+          "null_mean": 0.0506,
+          "null_sd": 0.0811,
+          "null_q025": -0.0922,
+          "null_q975": 0.1948,
+          "null_abs_p95": 0.1948,
+          "emp_p_two_sided": 0.0476,
+          "n_perm_ok": 20
+        },
+        "ESLP_A": {
+          "obs_nri": 0.091,
+          "null_mean": 0.0857,
+          "null_sd": 0.1261,
+          "null_q025": -0.0922,
+          "null_q975": 0.3299,
+          "null_abs_p95": 0.2312,
+          "emp_p_two_sided": 0.5714,
+          "n_perm_ok": 20
+        },
+        "ESLP_B1": {
+          "obs_nri": 0.169,
+          "null_mean": 0.0182,
+          "null_sd": 0.156,
+          "null_q025": -0.2208,
+          "null_q975": 0.2727,
+          "null_abs_p95": 0.2727,
+          "emp_p_two_sided": 0.3333,
+          "n_perm_ok": 20
+        },
+        "ESLP_B2": {
+          "obs_nri": 0.013,
+          "null_mean": 0.0922,
+          "null_sd": 0.0905,
+          "null_q025": -0.0649,
+          "null_q975": 0.2604,
+          "null_abs_p95": 0.2481,
+          "emp_p_two_sided": 0.9048,
+          "n_perm_ok": 20
+        },
+        "score_KO": {
+          "obs_nri": 0.091,
+          "null_mean": 0.0948,
+          "null_sd": 0.0798,
+          "null_q025": -0.0266,
+          "null_q975": 0.2481,
+          "null_abs_p95": 0.2234,
+          "emp_p_two_sided": 0.5238,
+          "n_perm_ok": 20
+        },
+        "NEG_D": {
+          "obs_nri": 0.117,
+          "null_mean": 0.0727,
+          "null_sd": 0.0818,
+          "null_q025": -0.0266,
+          "null_q975": 0.2617,
+          "null_abs_p95": 0.2247,
+          "emp_p_two_sided": 0.2381,
+          "n_perm_ok": 20
+        },
+        "RAND_3": {
+          "obs_nri": 0.195,
+          "null_mean": 0.0805,
+          "null_sd": 0.1169,
+          "null_q025": -0.0649,
+          "null_q975": 0.3013,
+          "null_abs_p95": 0.2519,
+          "emp_p_two_sided": 0.1905,
+          "n_perm_ok": 20
+        }
+      }
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "n": 106,
+      "B_perm": 20,
+      "seed": 0,
+      "stratified_by": "histology",
+      "features": {
+        "F_family": {
+          "obs_nri": 0.226,
+          "null_mean": 0.0906,
+          "null_sd": 0.1444,
+          "null_q025": -0.134,
+          "null_q975": 0.3038,
+          "null_abs_p95": 0.2679,
+          "emp_p_two_sided": 0.2857,
+          "n_perm_ok": 20
+        },
+        "G_genus": {
+          "obs_nri": 0.283,
+          "null_mean": 0.0547,
+          "null_sd": 0.1202,
+          "null_q025": -0.0962,
+          "null_q975": 0.275,
+          "null_abs_p95": 0.2481,
+          "emp_p_two_sided": 0.0952,
+          "n_perm_ok": 20
+        },
+        "S_species": {
+          "obs_nri": 0.283,
+          "null_mean": 0.0953,
+          "null_sd": 0.1133,
+          "null_q025": -0.0953,
+          "null_q975": 0.3245,
+          "null_abs_p95": 0.2528,
+          "emp_p_two_sided": 0.0952,
+          "n_perm_ok": 20
+        },
+        "T_strain": {
+          "obs_nri": 0.302,
+          "null_mean": 0.1236,
+          "null_sd": 0.0956,
+          "null_q025": -0.0495,
+          "null_q975": 0.2651,
+          "null_abs_p95": 0.2472,
+          "emp_p_two_sided": 0.0476,
+          "n_perm_ok": 20
+        },
+        "ESLP_A": {
+          "obs_nri": 0.019,
+          "null_mean": 0.1245,
+          "null_sd": 0.1325,
+          "null_q025": -0.134,
+          "null_q975": 0.284,
+          "null_abs_p95": 0.266,
+          "emp_p_two_sided": 0.8571,
+          "n_perm_ok": 20
+        },
+        "ESLP_B1": {
+          "obs_nri": -0.226,
+          "null_mean": 0.0632,
+          "null_sd": 0.215,
+          "null_q025": -0.2462,
+          "null_q975": 0.3019,
+          "null_abs_p95": 0.3019,
+          "emp_p_two_sided": 0.5238,
+          "n_perm_ok": 20
+        },
+        "ESLP_B2": {
+          "obs_nri": -0.075,
+          "null_mean": 0.066,
+          "null_sd": 0.0613,
+          "null_q025": -0.0585,
+          "null_q975": 0.142,
+          "null_abs_p95": 0.133,
+          "emp_p_two_sided": 0.619,
+          "n_perm_ok": 20
+        },
+        "score_KO": {
+          "obs_nri": 0.0,
+          "null_mean": 0.0689,
+          "null_sd": 0.0652,
+          "null_q025": -0.0377,
+          "null_q975": 0.1608,
+          "null_abs_p95": 0.1519,
+          "emp_p_two_sided": 1.0,
+          "n_perm_ok": 20
+        },
+        "NEG_D": {
+          "obs_nri": -0.075,
+          "null_mean": 0.0877,
+          "null_sd": 0.1128,
+          "null_q025": -0.1151,
+          "null_q975": 0.2363,
+          "null_abs_p95": 0.2274,
+          "emp_p_two_sided": 0.8095,
+          "n_perm_ok": 20
+        },
+        "RAND_3": {
+          "obs_nri": 0.075,
+          "null_mean": 0.067,
+          "null_sd": 0.071,
+          "null_q025": -0.0486,
+          "null_q975": 0.1896,
+          "null_abs_p95": 0.1717,
+          "emp_p_two_sided": 0.5714,
+          "n_perm_ok": 20
+        }
+      }
+    }
+  ],
+  "negative_control": {
+    "paper_SD_excluded_MAIN": {
+      "NEG_D": {
+        "obs_nri": 0.117,
+        "emp_p": 0.2381
+      },
+      "RAND_3": {
+        "obs_nri": 0.195,
+        "emp_p": 0.1905
+      },
+      "ESLP_A_ref": {
+        "obs_nri": 0.091,
+        "emp_p": 0.5714
+      },
+      "G_genus_ref": {
+        "obs_nri": 0.299,
+        "emp_p": 0.0476
+      }
+    },
+    "s13_6_SD_into_NR_SENSITIVITY": {
+      "NEG_D": {
+        "obs_nri": -0.075,
+        "emp_p": 0.8095
+      },
+      "RAND_3": {
+        "obs_nri": 0.075,
+        "emp_p": 0.5714
+      },
+      "ESLP_A_ref": {
+        "obs_nri": 0.019,
+        "emp_p": 0.8571
+      },
+      "G_genus_ref": {
+        "obs_nri": 0.283,
+        "emp_p": 0.0952
+      }
+    }
+  },
+  "sha256_inputs": {
+    "/data/gunjur_A_input/gj_MOESM3_springer.xlsx": "351889ed0ab92b0526227a779ed0fc54eefe1dc4040e42bb2cd9138c603d483c",
+    "/data/gunjur_A_input/gunjur_modeling_table.tsv": "e470f6a6de0c10fa9bfd7e1eebd1ec7658791bcf4efdbb699141ddc27add3efc",
+    "/data/gunjur_A/genome_family.tsv": "e3e5f5c02a64a15107c060d984b5d54099715353e9eee24e1dd73cb932203cd1",
+    "/data/gunjur_A/genome_ko.tsv": "cf1fdaad5d3b27c5eb35a3c4960d87f4dba036eead898f5cc005a2829a0a59d4"
+  },
+  "env": {
+    "sklearn": "1.4.2",
+    "numpy": "1.26.4"
+  }
+}

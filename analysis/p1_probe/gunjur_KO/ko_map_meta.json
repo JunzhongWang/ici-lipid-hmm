@@ -1,0 +1,9 @@
+{
+  "n_genomes_with_KO": 3283,
+  "n_KOs": 7660,
+  "n_diamond_hits": 8455186,
+  "n_hits_with_KO": 4286514,
+  "mapping": "qseqid(genome__contig__j)->genome; sseqid(MGYG)->eggNOG#query->KEGG_ko",
+  "threshold": "blastp --fast -k1 -e1e-5 (very-sensitive abandoned: 100k prots >6min, extrapolated 60+h)",
+  "source": "UHGG uhgp-90_eggNOG.tsv (KEGG_ko column, 47.2% coverage, 9885 unique KO)"
+}

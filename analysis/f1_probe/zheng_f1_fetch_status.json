@@ -1,0 +1,139 @@
+{
+  "probe": "Zheng label + F1 T1-T4 metadata probe",
+  "date": "2026-12-08 21:54:00",
+  "discipline": "metadata/API/small-manifest only; NO reads; NO inference; raw+SHA256 in raw/",
+  "fetch_status": [
+    {
+      "name": "zheng_epmc_supp.html",
+      "status": "failed",
+      "bytes": 0,
+      "sha256": ""
+    },
+    {
+      "name": "zheng_ena_sample.tsv",
+      "status": "failed",
+      "bytes": 0,
+      "sha256": ""
+    },
+    {
+      "name": "zheng_bmc_article.html",
+      "status": "ok",
+      "bytes": 385201,
+      "sha256": "46066b8b28e23fe677d13d2d3407395bd3eb5540488959fc23b5a70c47895d3d"
+    },
+    {
+      "name": "zheng_ncbi_oa.fcgi",
+      "status": "failed",
+      "bytes": 0,
+      "sha256": ""
+    },
+    {
+      "name": "t1_run_PRJNA354235.tsv",
+      "status": "ok",
+      "bytes": 449349,
+      "sha256": "0e816ee58259d3677e2e329af7ffee33036dcd8687de20c13a430190f2c327b6"
+    },
+    {
+      "name": "t1_run_PRJEB62473.tsv",
+      "status": "ok",
+      "bytes": 297722,
+      "sha256": "81d14415685f377878fb344730580104d8d1984ffdd608c72ef908afdda0c05b"
+    },
+    {
+      "name": "t1_run_PRJNA389280.tsv",
+      "status": "ok",
+      "bytes": 68590,
+      "sha256": "aac20995a7f2cc91705162250c84a5981631b8ebdbaf4efe8c770bc745dd4e34"
+    },
+    {
+      "name": "t1_sample_PRJNA354235.tsv",
+      "status": "failed",
+      "bytes": 0,
+      "sha256": ""
+    },
+    {
+      "name": "t1_sample_PRJEB62473.tsv",
+      "status": "failed",
+      "bytes": 0,
+      "sha256": ""
+    },
+    {
+      "name": "t1_sample_PRJNA389280.tsv",
+      "status": "failed",
+      "bytes": 0,
+      "sha256": ""
+    },
+    {
+      "name": "t1_sample_xml_PROBE.xml",
+      "status": "ok",
+      "bytes": 1853,
+      "sha256": "3684141e31fd79e55dacd4c16fcd4847abc261e9c277ee9d4d63d882da0c8378"
+    },
+    {
+      "name": "t2_epmc_ici_rna.json",
+      "status": "ok",
+      "bytes": 304,
+      "sha256": "f0bd25b8f396d2fb81e6f97c478d7d14a49621d8fe4aa9031b0742477e39f5f3"
+    },
+    {
+      "name": "t2_epmc_tumor_rna.json",
+      "status": "ok",
+      "bytes": 255,
+      "sha256": "3f5ba1750ab4e87beb0988d71c66d59d033029b8e22e04df4d3f831cbd224e90"
+    },
+    {
+      "name": "t2_epmc_posctrl.json",
+      "status": "ok",
+      "bytes": 37213,
+      "sha256": "d9a712fb0d76444cb2aa4bb45b952b6d8b0820ac405b7e0107fe4357e250dc30"
+    },
+    {
+      "name": "t2_ena_ici_rna.tsv",
+      "status": "ok",
+      "bytes": 4222514,
+      "sha256": "697b1b82ceef86a63c3af0aeaea2239f15d45e0dedbf2dc3ce8f6bc1fc923bc8"
+    },
+    {
+      "name": "t3_deer_repo.json",
+      "status": "ok",
+      "bytes": 5109,
+      "sha256": "cbf415f91d824d39bb2e73c6b4b70d4e59512715b0bfd22ba4850b3dcdcc7c00"
+    },
+    {
+      "name": "t3_deer_contents.json",
+      "status": "ok",
+      "bytes": 4988,
+      "sha256": "3e9bf223d85a0bae23b54ecf3dda7feebdc7496c3bf9d431f4b9a1552f275765"
+    },
+    {
+      "name": "t3_deer_env_cpu.yml",
+      "status": "ok",
+      "bytes": 1512,
+      "sha256": "56b946e9756fca9d97f25e25c742ef97df714dcd711cf366f3d3b20a2c726150"
+    },
+    {
+      "name": "t3_deer_readme.md",
+      "status": "failed",
+      "bytes": 0,
+      "sha256": ""
+    },
+    {
+      "name": "t3_hf_deer.json",
+      "status": "failed",
+      "bytes": 0,
+      "sha256": ""
+    },
+    {
+      "name": "t4_zenodo_17456214.json",
+      "status": "ok",
+      "bytes": 4400,
+      "sha256": "26fd29b6b4ece2466e375932b536a0599b344563ccd946f79093da4fadb5ec6a"
+    },
+    {
+      "name": "t4_gmps_home.html",
+      "status": "ok",
+      "bytes": 40693,
+      "sha256": "1be3efa1c1168070e7d1243cf8944edf5330a4fbe9785efce3e9a2960cc13974"
+    }
+  ]
+}

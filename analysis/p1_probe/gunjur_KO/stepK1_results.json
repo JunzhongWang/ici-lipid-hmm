@@ -1,0 +1,115 @@
+{
+  "layer": "KO (genetic potential, genome->strain abundance projection, log1p CPM PCA PC1)",
+  "n_genomes": 3283,
+  "n_KOs": 7660,
+  "n_strains_with_KO": 1397,
+  "n_samples_projected": 106,
+  "n_modeling_records": 106,
+  "KO_PC1_explained_var": 0.1804,
+  "baseline": "ALB+LDH+NLR",
+  "primary_label": "paper (SD excluded, R26/NR51)",
+  "sensitivity_label": "§13.6 (SD into NR, R26/NR80)",
+  "scope": "secondary/exploratory, KO genetic potential, hypothesis-generating, R=26",
+  "nri_idi_definition": "与 HMM/taxonomy 层逐字一致: category-free by direction; IDI=mean|p_new-p_base|",
+  "results": [
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "n": 77,
+      "n_R": 26,
+      "n_NR": 51,
+      "auc_base": 0.67,
+      "auc_KO": 0.701,
+      "auc_delta": 0.03,
+      "nri_KO": 0.091,
+      "idi_KO": 0.0482,
+      "nri_up": 42,
+      "nri_down": 35
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "n": 106,
+      "n_R": 26,
+      "n_NR": 80,
+      "auc_base": 0.614,
+      "auc_KO": 0.627,
+      "auc_delta": 0.013,
+      "nri_KO": 0.0,
+      "idi_KO": 0.028,
+      "nri_up": 53,
+      "nri_down": 53
+    }
+  ],
+  "verify": [
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "boot_point": 0.091,
+      "exact_point": 0.091
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "boot_point": 0.0,
+      "exact_point": 0.0
+    }
+  ],
+  "all_match": true,
+  "bootstrap": [
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "n": 77,
+      "B": 1000,
+      "seed": 0,
+      "stratified": true,
+      "point": {
+        "auc_KO": 0.701,
+        "nri": 0.091,
+        "idi": 0.0482
+      },
+      "ci95": {
+        "nri": [
+          -0.0909,
+          0.3506
+        ],
+        "idi": [
+          0.0016,
+          0.1217
+        ],
+        "auc_delta": [
+          -0.0121,
+          0.1282
+        ]
+      },
+      "frac_nri_pos": 0.87,
+      "n_boot_ok": 1000,
+      "n_boot_fail": 0
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "n": 106,
+      "B": 1000,
+      "seed": 0,
+      "stratified": true,
+      "point": {
+        "auc_KO": 0.627,
+        "nri": 0.0,
+        "idi": 0.028
+      },
+      "ci95": {
+        "nri": [
+          -0.0948,
+          0.2642
+        ],
+        "idi": [
+          0.0022,
+          0.0903
+        ],
+        "auc_delta": [
+          -0.0202,
+          0.1125
+        ]
+      },
+      "frac_nri_pos": 0.715,
+      "n_boot_ok": 1000,
+      "n_boot_fail": 0
+    }
+  ]
+}

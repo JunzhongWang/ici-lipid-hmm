@@ -1,0 +1,308 @@
+{
+  "layer": "taxonomy CLR-PC1",
+  "verify": [
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "rank": "F_family",
+      "boot_point": {
+        "nri": 0.221,
+        "idi": 0.0859
+      },
+      "exact_point": {
+        "nri": 0.221
+      }
+    },
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "rank": "G_genus",
+      "boot_point": {
+        "nri": 0.299,
+        "idi": 0.0996
+      },
+      "exact_point": {
+        "nri": 0.299
+      }
+    },
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "rank": "S_species",
+      "boot_point": {
+        "nri": 0.273,
+        "idi": 0.1003
+      },
+      "exact_point": {
+        "nri": 0.273
+      }
+    },
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "rank": "T_strain",
+      "boot_point": {
+        "nri": 0.273,
+        "idi": 0.1074
+      },
+      "exact_point": {
+        "nri": 0.273
+      }
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "rank": "F_family",
+      "boot_point": {
+        "nri": 0.226,
+        "idi": 0.0502
+      },
+      "exact_point": {
+        "nri": 0.226
+      }
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "rank": "G_genus",
+      "boot_point": {
+        "nri": 0.283,
+        "idi": 0.0645
+      },
+      "exact_point": {
+        "nri": 0.283
+      }
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "rank": "S_species",
+      "boot_point": {
+        "nri": 0.283,
+        "idi": 0.0638
+      },
+      "exact_point": {
+        "nri": 0.283
+      }
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "rank": "T_strain",
+      "boot_point": {
+        "nri": 0.302,
+        "idi": 0.0664
+      },
+      "exact_point": {
+        "nri": 0.302
+      }
+    }
+  ],
+  "all_match": true,
+  "nri_idi_definition": "与 step3 同款: category-free by direction; IDI=mean|p_new-p_base|",
+  "env": "numpy/scipy/sklearn 本机; LogisticRegression(max_iter=1000,solver=lbfgs); bootstrap B=1000 seed=0",
+  "results": [
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "n": 77,
+      "B": 1000,
+      "seed": 0,
+      "stratified": true,
+      "modules": {
+        "F_family": {
+          "point": {
+            "auc": 0.733,
+            "nri": 0.221,
+            "idi": 0.0859
+          },
+          "ci95": {
+            "nri": [
+              0.013,
+              0.5065
+            ],
+            "idi": [
+              0.0167,
+              0.159
+            ],
+            "auc_delta": [
+              -0.003,
+              0.1774
+            ]
+          },
+          "frac_nri_pos": 0.983,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "G_genus": {
+          "point": {
+            "auc": 0.73,
+            "nri": 0.299,
+            "idi": 0.0996
+          },
+          "ci95": {
+            "nri": [
+              0.0649,
+              0.5065
+            ],
+            "idi": [
+              0.0263,
+              0.1685
+            ],
+            "auc_delta": [
+              -0.0083,
+              0.1908
+            ]
+          },
+          "frac_nri_pos": 0.991,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "S_species": {
+          "point": {
+            "auc": 0.719,
+            "nri": 0.273,
+            "idi": 0.1003
+          },
+          "ci95": {
+            "nri": [
+              0.0649,
+              0.5065
+            ],
+            "idi": [
+              0.0336,
+              0.1632
+            ],
+            "auc_delta": [
+              -0.0106,
+              0.2187
+            ]
+          },
+          "frac_nri_pos": 0.997,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "T_strain": {
+          "point": {
+            "auc": 0.729,
+            "nri": 0.273,
+            "idi": 0.1074
+          },
+          "ci95": {
+            "nri": [
+              0.0649,
+              0.5325
+            ],
+            "idi": [
+              0.0405,
+              0.1711
+            ],
+            "auc_delta": [
+              -0.0174,
+              0.2233
+            ]
+          },
+          "frac_nri_pos": 0.996,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        }
+      }
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "n": 106,
+      "B": 1000,
+      "seed": 0,
+      "stratified": true,
+      "modules": {
+        "F_family": {
+          "point": {
+            "auc": 0.676,
+            "nri": 0.226,
+            "idi": 0.0502
+          },
+          "ci95": {
+            "nri": [
+              -0.0943,
+              0.434
+            ],
+            "idi": [
+              0.0041,
+              0.1097
+            ],
+            "auc_delta": [
+              -0.0106,
+              0.1756
+            ]
+          },
+          "frac_nri_pos": 0.956,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "G_genus": {
+          "point": {
+            "auc": 0.693,
+            "nri": 0.283,
+            "idi": 0.0645
+          },
+          "ci95": {
+            "nri": [
+              0.0377,
+              0.4717
+            ],
+            "idi": [
+              0.009,
+              0.1265
+            ],
+            "auc_delta": [
+              -0.0082,
+              0.2005
+            ]
+          },
+          "frac_nri_pos": 0.982,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "S_species": {
+          "point": {
+            "auc": 0.683,
+            "nri": 0.283,
+            "idi": 0.0638
+          },
+          "ci95": {
+            "nri": [
+              0.0755,
+              0.4717
+            ],
+            "idi": [
+              0.0103,
+              0.1213
+            ],
+            "auc_delta": [
+              -0.0048,
+              0.2178
+            ]
+          },
+          "frac_nri_pos": 0.987,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        },
+        "T_strain": {
+          "point": {
+            "auc": 0.683,
+            "nri": 0.302,
+            "idi": 0.0664
+          },
+          "ci95": {
+            "nri": [
+              0.0755,
+              0.4717
+            ],
+            "idi": [
+              0.0148,
+              0.1242
+            ],
+            "auc_delta": [
+              -0.0091,
+              0.2116
+            ]
+          },
+          "frac_nri_pos": 0.99,
+          "n_boot_ok": 1000,
+          "n_boot_fail": 0
+        }
+      }
+    }
+  ]
+}

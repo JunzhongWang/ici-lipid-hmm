@@ -1,0 +1,256 @@
+{
+  "probe": "P0 metadata/reachability probe",
+  "date": "2026-12-08 19:32:18",
+  "discipline": "metadata + HEAD only; NO reads downloaded; raw responses + SHA256 in raw/",
+  "endpoints": [
+    {
+      "name": "ena_run_PRJEB61942.tsv",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB61942&result=read_run&fields=run_accession,sample_accession,sample_title,sample_alias,study_accession,secondary_study_accession,read_count,base_count,fastq_bytes,fastq_ftp,fastq_md5,library_layout,library_strategy,library_source,instrument_platform,instrument_model,scientific_name&format=tsv&limit=0"
+    },
+    {
+      "name": "ena_run_ERP147020.tsv",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=ERP147020&result=read_run&fields=run_accession,sample_accession,sample_title,sample_alias,study_accession,secondary_study_accession,read_count,base_count,fastq_bytes,fastq_ftp,fastq_md5,library_layout,library_strategy,library_source,instrument_platform,instrument_model,scientific_name&format=tsv&limit=0"
+    },
+    {
+      "name": "ena_run_PRJNA505228.tsv",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA505228&result=read_run&fields=run_accession,sample_accession,sample_title,sample_alias,study_accession,secondary_study_accession,read_count,base_count,fastq_bytes,fastq_ftp,fastq_md5,library_layout,library_strategy,library_source,instrument_platform,instrument_model,scientific_name&format=tsv&limit=0"
+    },
+    {
+      "name": "ena_study_PRJEB61942.xml",
+      "url": "https://www.ebi.ac.uk/ena/browser/api/xml/PRJEB61942"
+    },
+    {
+      "name": "ena_study_PRJNA505228.xml",
+      "url": "https://www.ebi.ac.uk/ena/browser/api/xml/PRJNA505228"
+    },
+    {
+      "name": "epmc_PMC11629153.xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11629153/fullTextXML"
+    },
+    {
+      "name": "epmc_PMC6651993.xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6651993/fullTextXML"
+    },
+    {
+      "name": "epmc_PMC10957475.xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10957475/fullTextXML"
+    },
+    {
+      "name": "ncbi_esearch_PRJNA505228.json",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=sra&term=PRJNA505228%5BAccession%5D&retmax=300&retmode=json"
+    },
+    {
+      "name": "ena_search_CA209538.tsv",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/search?result=read_study&query=study_title%3D%22%2ACA209-538%2A%22&fields=study_accession,secondary_study_accession,study_title,study_alias&format=tsv&limit=0"
+    },
+    {
+      "name": "epmc_search_gunjur.json",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Gunjur%22%20AND%20PUB_YEAR%3A2024&format=json&pageSize=10&resultType=core"
+    }
+  ],
+  "fetch_status": [
+    {
+      "name": "ena_run_PRJEB61942.tsv",
+      "status": "failed",
+      "bytes": 0,
+      "sha256": ""
+    },
+    {
+      "name": "ena_run_ERP147020.tsv",
+      "status": "ok",
+      "bytes": 65853,
+      "sha256": "6989efecb323f1db61863221c7e2a5dc58dfe349768e62469e758da839cc74a7"
+    },
+    {
+      "name": "ena_run_PRJNA505228.tsv",
+      "status": "ok",
+      "bytes": 13352,
+      "sha256": "bffbdc3c5dbe5a91961b1adc43ee55d9eee4fe6dbb5cb22da0cf24f3123d9ce1"
+    },
+    {
+      "name": "ena_study_PRJEB61942.xml",
+      "status": "ok",
+      "bytes": 2326,
+      "sha256": "94d4b22e0b59307f140ff3fd89b1567190b2169d78887191fb4d8c039bca51b2"
+    },
+    {
+      "name": "ena_study_PRJNA505228.xml",
+      "status": "failed",
+      "bytes": 0,
+      "sha256": ""
+    },
+    {
+      "name": "epmc_PMC11629153.xml",
+      "status": "ok",
+      "bytes": 294018,
+      "sha256": "4f6e3f1908b94d14bc0743ef5117b50d4582332243809f106ebb0d3ed99db904"
+    },
+    {
+      "name": "epmc_PMC6651993.xml",
+      "status": "failed",
+      "bytes": 0,
+      "sha256": ""
+    },
+    {
+      "name": "epmc_PMC10957475.xml",
+      "status": "failed",
+      "bytes": 0,
+      "sha256": ""
+    },
+    {
+      "name": "ncbi_esearch_PRJNA505228.json",
+      "status": "ok",
+      "bytes": 361,
+      "sha256": "b160252e9def8ab7bb7ca1cede96626191e80b26d6c28736922d97ea5989927f"
+    },
+    {
+      "name": "ena_search_CA209538.tsv",
+      "status": "ok",
+      "bytes": 80,
+      "sha256": "ee93f427aec65e6b3569248b5394a61375f3a1fc627b1b0caefc7ba53e30f4b5"
+    },
+    {
+      "name": "epmc_search_gunjur.json",
+      "status": "ok",
+      "bytes": 27957,
+      "sha256": "519de9adacbd887f5a094f6db55b0b638794f08bb9d0049a83344d86fd90a22a"
+    }
+  ],
+  "ena_run_tables": {
+    "PRJEB61942": null,
+    "ERP147020": {
+      "header": [
+        "run_accession",
+        "sample_accession",
+        "sample_title",
+        "sample_alias",
+        "study_accession",
+        "secondary_study_accession",
+        "read_count",
+        "base_count",
+        "fastq_bytes",
+        "fastq_ftp",
+        "fastq_md5",
+        "library_layout",
+        "library_strategy",
+        "library_source",
+        "instrument_platform",
+        "instrument_model",
+        "scientific_name"
+      ],
+      "n_rows": 159,
+      "n_runs": 159,
+      "n_unique_samples": 159,
+      "run_first": [
+        "ERR13827976",
+        "ERR13827978",
+        "ERR13827980"
+      ],
+      "run_last": [
+        "ERR13877971",
+        "ERR13877974",
+        "ERR13877980"
+      ],
+      "sample_title_examples": [
+        "IEO_longitudinal-melanoma",
+        "IEO_longitudinal-melanoma",
+        "IEO_longitudinal-melanoma",
+        "IEO_longitudinal-melanoma",
+        "IEO_longitudinal-melanoma"
+      ],
+      "read_count_sum": 3811657244,
+      "base_count_sum": 564553276605,
+      "base_count_min": 882500,
+      "base_count_median": 55394194,
+      "base_count_max": 13447095397,
+      "fastq_bytes_sum_first_mate": 146950560941,
+      "n_rows_with_fastq_ftp": 159,
+      "fastq_ftp_example": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR138/076/ERR13827976/ERR13827976_1.fastq.gz",
+      "library_layouts": [
+        "PAIRED"
+      ],
+      "instrument_platforms": [
+        "ILLUMINA"
+      ],
+      "library_sources": [
+        "METAGENOMIC"
+      ]
+    },
+    "PRJNA505228": {
+      "header": [
+        "run_accession",
+        "sample_accession",
+        "sample_title",
+        "sample_alias",
+        "study_accession",
+        "secondary_study_accession",
+        "read_count",
+        "base_count",
+        "fastq_bytes",
+        "fastq_ftp",
+        "fastq_md5",
+        "library_layout",
+        "library_strategy",
+        "library_source",
+        "instrument_platform",
+        "instrument_model",
+        "scientific_name"
+      ],
+      "n_rows": 50,
+      "n_runs": 50,
+      "n_unique_samples": 50,
+      "run_first": [
+        "SRR8185566",
+        "SRR8185569",
+        "SRR8185572"
+      ],
+      "run_last": [
+        "SRR8185594",
+        "SRR8185601",
+        "SRR8185603"
+      ],
+      "sample_title_examples": [
+        "fecal sample",
+        "fecal sample",
+        "fecal sample",
+        "fecal sample",
+        "fecal sample"
+      ],
+      "read_count_sum": 5395282982,
+      "base_count_sum": 539528298200,
+      "base_count_min": 7124938200,
+      "base_count_median": 10577987600,
+      "base_count_max": 15641912000,
+      "fastq_bytes_sum_first_mate": 501556247900,
+      "n_rows_with_fastq_ftp": 50,
+      "fastq_ftp_example": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR818/006/SRR8185566/SRR8185566.fastq.gz",
+      "library_layouts": [
+        "PAIRED"
+      ],
+      "instrument_platforms": [
+        "BGISEQ"
+      ],
+      "library_sources": [
+        "GENOMIC"
+      ]
+    }
+  },
+  "fastq_head_reachability": {
+    "PRJEB61942": {
+      "result": "no_fastq_link_in_tsv"
+    },
+    "ERP147020": {
+      "status": 200,
+      "content_length": "5976785",
+      "last_modified": "Thu, 17 Oct 2024 17:28:58 GMT",
+      "result": "reachable",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR138/076/ERR13827976/ERR13827976_1.fastq.gz"
+    },
+    "PRJNA505228": {
+      "status": null,
+      "result": "error",
+      "detail": "URLError(OSError('Tunnel connection failed: 502 Bad Gateway'))",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR818/006/SRR8185566/SRR8185566.fastq.gz"
+    }
+  }
+}

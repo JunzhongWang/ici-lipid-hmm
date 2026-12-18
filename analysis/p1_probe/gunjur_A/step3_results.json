@@ -1,0 +1,62 @@
+{
+  "n_genomes": 3283,
+  "n_families": 108,
+  "n_strains_with_family": 1397,
+  "n_samples_projected": 106,
+  "n_modeling_records": 106,
+  "module_family_counts": {
+    "A": 24,
+    "B1": 3,
+    "B2": 8
+  },
+  "baseline": "ALB+LDH+NLR (γGT作废)",
+  "primary_label": "paper (SD排除, R26/NR51)",
+  "sensitivity_label": "§13.6 (SD并入NR, R26/NR80)",
+  "scope": "secondary/exploratory, genetic-potential only, hypothesis-generating",
+  "results": [
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "n": 77,
+      "n_R": 26,
+      "n_NR": 51,
+      "auc_base": 0.67,
+      "auc_A": 0.679,
+      "nri_A": 0.091,
+      "idi_A": 0.0213,
+      "nri_up_A": 42,
+      "nri_down_A": 35,
+      "auc_B1": 0.671,
+      "nri_B1": 0.169,
+      "idi_B1": 0.0086,
+      "nri_up_B1": 45,
+      "nri_down_B1": 32,
+      "auc_B2": 0.705,
+      "nri_B2": 0.013,
+      "idi_B2": 0.0657,
+      "nri_up_B2": 39,
+      "nri_down_B2": 38
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "n": 106,
+      "n_R": 26,
+      "n_NR": 80,
+      "auc_base": 0.614,
+      "auc_A": 0.625,
+      "nri_A": 0.019,
+      "idi_A": 0.0129,
+      "nri_up_A": 54,
+      "nri_down_A": 52,
+      "auc_B1": 0.616,
+      "nri_B1": -0.226,
+      "idi_B1": 0.0058,
+      "nri_up_B1": 41,
+      "nri_down_B1": 65,
+      "auc_B2": 0.633,
+      "nri_B2": -0.075,
+      "idi_B2": 0.0281,
+      "nri_up_B2": 49,
+      "nri_down_B2": 57
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "route": "B_reads_DIAMOND_115HMM (sensitivity/orthogonal to route A)",
+  "n_samples_with_matrix": 106,
+  "n_modeling_records": 106,
+  "n_families_detected": 111,
+  "module_family_counts": {
+    "A": 24,
+    "B1": 3,
+    "B2": 10
+  },
+  "baseline": "ALB+LDH+NLR (γGT作废)",
+  "primary_label": "paper (SD排除, R26/NR51)",
+  "sensitivity_label": "§13.6 (SD并入NR, R26/NR80)",
+  "nri_idi_definition": "step3 同款: category-free NRI by direction (cutoff 定义但未用); IDI=mean|p_new-p_base|",
+  "scope": "secondary/exploratory, reads-detection only, hypothesis-generating; R=26, 不夸大, 不等同湿实验",
+  "results": [
+    {
+      "cohort": "paper_SD_excluded_MAIN",
+      "n": 77,
+      "n_R": 26,
+      "n_NR": 51,
+      "auc_base": 0.67,
+      "auc_A": 0.692,
+      "nri_A": 0.247,
+      "idi_A": 0.0393,
+      "nri_up_A": 48,
+      "nri_down_A": 29,
+      "auc_B1": 0.679,
+      "nri_B1": 0.169,
+      "idi_B1": 0.0208,
+      "nri_up_B1": 45,
+      "nri_down_B1": 32,
+      "auc_B2": 0.738,
+      "nri_B2": 0.091,
+      "idi_B2": 0.082,
+      "nri_up_B2": 42,
+      "nri_down_B2": 35
+    },
+    {
+      "cohort": "s13_6_SD_into_NR_SENSITIVITY",
+      "n": 106,
+      "n_R": 26,
+      "n_NR": 80,
+      "auc_base": 0.614,
+      "auc_A": 0.637,
+      "nri_A": 0.132,
+      "idi_A": 0.0219,
+      "nri_up_A": 60,
+      "nri_down_A": 46,
+      "auc_B1": 0.613,
+      "nri_B1": 0.189,
+      "idi_B1": 0.0038,
+      "nri_up_B1": 63,
+      "nri_down_B1": 43,
+      "auc_B2": 0.693,
+      "nri_B2": 0.075,
+      "idi_B2": 0.0597,
+      "nri_up_B2": 57,
+      "nri_down_B2": 49
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "n_genomes_with_hits": 3283,
+  "n_families_detected": 108,
+  "threshold_88": "--cut_ga",
+  "threshold_27": "-E 1e-3",
+  "BaiE_custom": "score>=50 (\u672c\u9879\u76eepilot\u7ecf\u9a8c\u9608\u503c, \u5f85\u6821\u51c6)",
+  "hmmsearch_version": "# HMMER 3.4 (Aug 2023); http://hmmer.org/",
+  "finished": "2026-12-11 01:02:51"
+}

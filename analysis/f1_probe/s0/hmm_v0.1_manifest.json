@@ -1,0 +1,960 @@
+{
+  "freeze_id": "115 HMM v0.1",
+  "frozen_at": "2026-12-08",
+  "p2_l1_verified_at": "2026-12-09",
+  "canonical_evidence": "f1_probe/F1_P2文献合规硬检查判定报告_20261209.md",
+  "note": "This manifest is DERIVED from frozen HMM files. No HMM file was modified.",
+  "n_families": 115,
+  "sources": {
+    "Valk88": {
+      "citation": "Valk LC et al. Gut Microbes 2026;18(1):2756735. doi:10.1080/19490976.2026.2756735. PMID 43013265; PMCID PMC13761379",
+      "dataset": "Valk L, Boekhorst J. Zenodo record 20795554, doi:10.5281/zenodo.20795554 (v1, is_last=true, published 2026-06-22)",
+      "concept_doi": "10.5281/zenodo.20795553",
+      "license": "CC BY 4.0",
+      "archive_file": "hmm115/Zenodo_88HMM.txt",
+      "archive_md5": "9cbb254420cf7688a6112ac4fee0f326",
+      "archive_size_bytes": 18019203,
+      "counts_verified": "88/88 files contain GA/TC/NC lines; Valk Methods defines GA only, uses --cut_ga"
+    },
+    "BileActome27": {
+      "citation": "Zhang B, Jiang X, Zhao H, Wang B. ISME Commun 2026;6(1):ycag205. doi:10.1093/ismeco/ycag205. PMID 42604251; PMCID PMC13477222",
+      "repository": "https://github.com/1362996609zby/Bile_acid_v2",
+      "license": "CC BY 4.0",
+      "counts_verified": "27/27 files have NO built-in GA/TC/NC; paper uses E <= 1e-3"
+    }
+  },
+  "project_specific_threshold": {
+    "BaiE": "score >= 50 is an empirical threshold from our 47-genome pilot, NOT a resource parameter; requires calibration (CW-20261209-01)"
+  },
+  "known_coverage_gaps": [
+    "spiR (Arp/Hall, Nat Commun 2026;17:3495) not in panel",
+    "spiE (Jiang/Hall, bioRxiv 2026, PMID 42926716) not in panel",
+    "ismB (Tinoco/Balskus, bioRxiv 2025) not in panel",
+    "5betaChR (Netter, FEBS J 2025, PMID 40364602) not in panel",
+    "ismA is biochemically validated (Kenny 2020 PMC7435688 L1) but NOT a sufficient/necessary marker; ism pathway not strictly required (SpiE 2026 L1)",
+    "Valk 2026 (published 2026-11-11) still uses the 2020 ismA annotation; full text has zero IsmB/coprostanol mentions"
+  ],
+  "v0_2_trigger": "ANY family add/remove or ANY threshold change => full downstream rerun + explicit deprecation pointers on all old numbers",
+  "families": [
+    {
+      "name": "AfAas1",
+      "file": "hmm115/88/AfAas1.hmm",
+      "sha256": "2f3047130c28b128f1f4ed4b43bfbdac04ad472c254d89db97c691e1c2cb59fa",
+      "source_group": "Valk88",
+      "builtin_ga": 754.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "BtSULT",
+      "file": "hmm115/88/BtSULT.hmm",
+      "sha256": "50ce03fa8ff07ca4a1285e526db8697fcac0757df76a165cde4d7ab23581e22c",
+      "source_group": "Valk88",
+      "builtin_ga": 332.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "CLA-DC",
+      "file": "hmm115/88/CLA-DC.hmm",
+      "sha256": "fedba3546e1a3bd7786e2043d71731810cdca30952aa36164854c5eea6633d83",
+      "source_group": "Valk88",
+      "builtin_ga": 341.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "CLA-DH",
+      "file": "hmm115/88/CLA-DH.hmm",
+      "sha256": "63bed0c8e574857b072bb7de1808ace01c657b9144c87f82ef924436ec44c3e3",
+      "source_group": "Valk88",
+      "builtin_ga": 283.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "CLA-ER",
+      "file": "hmm115/88/CLA-ER.hmm",
+      "sha256": "cfb4de43b9a707078a43b2b264b17c76793cddaa22df7d17a58c7e81debcb80e",
+      "source_group": "Valk88",
+      "builtin_ga": 195.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "CLA-HY",
+      "file": "hmm115/88/CLA-HY.hmm",
+      "sha256": "ca09a451c1206bc843139bfa24b7a75e1f22300fa5703f4771f3f0823c5ee65a",
+      "source_group": "Valk88",
+      "builtin_ga": 428.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "FRD1",
+      "file": "hmm115/88/FRD1.hmm",
+      "sha256": "9c27a40ec86fbc80d2ba9bc08aa890bd964d13b8e1e3896c27dd1f40e236a343",
+      "source_group": "Valk88",
+      "builtin_ga": 144.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "FRD3",
+      "file": "hmm115/88/FRD3.hmm",
+      "sha256": "1abc8c08f07874680eaa54645df4bd5a813ad60c7e2c238c00f358a0c454c14f",
+      "source_group": "Valk88",
+      "builtin_ga": 269.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "HsaA",
+      "file": "hmm115/88/HsaA.hmm",
+      "sha256": "51a29faafa4d82c06514e680ba670ad65b71e35adff02a457b1fcbf0913217b1",
+      "source_group": "Valk88",
+      "builtin_ga": 318.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "HsaC",
+      "file": "hmm115/88/HsaC.hmm",
+      "sha256": "3a2eed86e2fefe150903a7298a84f96f7045745abac0f1207fd18605d1c7aed7",
+      "source_group": "Valk88",
+      "builtin_ga": 316.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "HsaD",
+      "file": "hmm115/88/HsaD.hmm",
+      "sha256": "e88763051e5fdd7522ae681825fbc2bd6d5d313a60ac6f6d4735f629a0aef8ff",
+      "source_group": "Valk88",
+      "builtin_ga": 249.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "HsaE",
+      "file": "hmm115/88/HsaE.hmm",
+      "sha256": "40511c58befef2e9346af0eb90ec75bc12fa63a8565a4dc15d731e8a34f7e4fc",
+      "source_group": "Valk88",
+      "builtin_ga": 175.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "HsaF",
+      "file": "hmm115/88/HsaF.hmm",
+      "sha256": "ad90cff065692a8303bb8f7b23659adec7170960cbd384d95b2bccfd3c03d999",
+      "source_group": "Valk88",
+      "builtin_ga": 363.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "HsaG",
+      "file": "hmm115/88/HsaG.hmm",
+      "sha256": "f836eb73bb6085b8d3df1e6c4cc569aee8f928d2f8ff24165c820bb410988395",
+      "source_group": "Valk88",
+      "builtin_ga": 238.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "KshA",
+      "file": "hmm115/88/KshA.hmm",
+      "sha256": "869cbc24dcd13b8ada45df1ff9c061fdde9a71b6b10eca9120307803098c319c",
+      "source_group": "Valk88",
+      "builtin_ga": 271.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "MGLL",
+      "file": "hmm115/88/MGLL.hmm",
+      "sha256": "d78f6ca28df6a2b90fba599f83442ae2f9588c8e31a6215e632be82463d32cbb",
+      "source_group": "Valk88",
+      "builtin_ga": 197.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "SPT",
+      "file": "hmm115/88/SPT.hmm",
+      "sha256": "35f93d50ad8fe32f396cb060c4939cdb2414a1a903456de0d2b21b437c320ad0",
+      "source_group": "Valk88",
+      "builtin_ga": 545.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "TGL2",
+      "file": "hmm115/88/TGL2.hmm",
+      "sha256": "61fe7427d7b4f8f209de022311d76c7c5c2e33d73bfb902d9d43e8d62e69876b",
+      "source_group": "Valk88",
+      "builtin_ga": 216.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "aasC",
+      "file": "hmm115/88/aasC.hmm",
+      "sha256": "8a77bfbe6735d294f0c7557acd20fedbfeb673a1a27e761b90303a4d74c34994",
+      "source_group": "Valk88",
+      "builtin_ga": 300.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "aceA",
+      "file": "hmm115/88/aceA.hmm",
+      "sha256": "f03f6fa4c57f336f7ad52699e54585d55f3b706aea5063d7e869712e8c00f7af",
+      "source_group": "Valk88",
+      "builtin_ga": 368.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "acnA",
+      "file": "hmm115/88/acnA.hmm",
+      "sha256": "1ae9d6d26a370f0b53d11e4cb3f88842012fa518be80373b51d471929ae5be35",
+      "source_group": "Valk88",
+      "builtin_ga": 348.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "acnB",
+      "file": "hmm115/88/acnB.hmm",
+      "sha256": "de3d1fddf3e75782f278832f900fa0d458a2aeb60dd6398d800b0f7a4e10f96d",
+      "source_group": "Valk88",
+      "builtin_ga": 843.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "betA",
+      "file": "hmm115/88/betA.hmm",
+      "sha256": "04155e50d5238f2063c301482e71843232300a8ffa3b16cba34a26e3e2075fc6",
+      "source_group": "Valk88",
+      "builtin_ga": 576.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "betB",
+      "file": "hmm115/88/betB.hmm",
+      "sha256": "f74baecaafc440b99f9a1248464141ae9efb157c81922e18a03527f5b19cca6d",
+      "source_group": "Valk88",
+      "builtin_ga": 579.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "choD",
+      "file": "hmm115/88/choD.hmm",
+      "sha256": "8d377b8ab7f0c350362faa77211f89a09bf18c5897431fec4d86feca8be6c4b9",
+      "source_group": "Valk88",
+      "builtin_ga": 604.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "cutC",
+      "file": "hmm115/88/cutC.hmm",
+      "sha256": "d5dbb786dd0f6866c8b75efe2853db81ac9c7145c2d2f7bbaf283b130fdbae26",
+      "source_group": "Valk88",
+      "builtin_ga": 486.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "cutD",
+      "file": "hmm115/88/cutD.hmm",
+      "sha256": "e62c244d74c0c0fb041b00d005a1526985a90b5e467102df640f9e902c512acf",
+      "source_group": "Valk88",
+      "builtin_ga": 208.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "cyp125",
+      "file": "hmm115/88/cyp125.hmm",
+      "sha256": "8fc61b37f1499007e8bc359e02391bebba12c862b1412f96cc989ba9f2ec2a3a",
+      "source_group": "Valk88",
+      "builtin_ga": 465.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "cypC",
+      "file": "hmm115/88/cypC.hmm",
+      "sha256": "f537778af7ab34a39da237ef887906c70d25d3f74120826aa4b7dfff80f18e9e",
+      "source_group": "Valk88",
+      "builtin_ga": 453.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "cysC",
+      "file": "hmm115/88/cysC.hmm",
+      "sha256": "845064e9c3f586aca4c3173a88ba9b6ea63079200a4fe619055e0cc7046da2f7",
+      "source_group": "Valk88",
+      "builtin_ga": 180.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "cysD",
+      "file": "hmm115/88/cysD.hmm",
+      "sha256": "aaa6cdd0489475661f6433c237d796075ea59a0cd165eb8efeed3855091772e5",
+      "source_group": "Valk88",
+      "builtin_ga": 186.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "dhaK",
+      "file": "hmm115/88/dhaK.hmm",
+      "sha256": "7378960b22e2e39c6aeb51cf589386c039776efadc254c051e5a6eaea0a7d9d4",
+      "source_group": "Valk88",
+      "builtin_ga": 417.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "dhaT",
+      "file": "hmm115/88/dhaT.hmm",
+      "sha256": "02a50b31d0043950d4be25e5d2875de175d243cbc7517e55b4f175f13bd9ab3a",
+      "source_group": "Valk88",
+      "builtin_ga": 384.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "dhbC",
+      "file": "hmm115/88/dhbC.hmm",
+      "sha256": "11a7f518b7ab865c89213c02d81a4902663ff9a6bdbb05cd642c1f0e1a7c2ba3",
+      "source_group": "Valk88",
+      "builtin_ga": 252.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "dhbE",
+      "file": "hmm115/88/dhbE.hmm",
+      "sha256": "17d1a25832ff7b9d92c5e0a570a7cfc685c64a8a9c49aa3c5be188d775f5ec1d",
+      "source_group": "Valk88",
+      "builtin_ga": 552.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "eRG3",
+      "file": "hmm115/88/eRG3.hmm",
+      "sha256": "dde92e2adb2d32e682e4f0eed6c905529a2bdd46fbaa7bc91ed30ecb571d8464",
+      "source_group": "Valk88",
+      "builtin_ga": 360.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "fadA",
+      "file": "hmm115/88/fadA.hmm",
+      "sha256": "6360275341f0a63a07eac05469b479a97614b7d2fd7c2d9b0d653329723a6f32",
+      "source_group": "Valk88",
+      "builtin_ga": 540.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "fadB",
+      "file": "hmm115/88/fadB.hmm",
+      "sha256": "c73202c8b9997b02974f699b1eeacb0381c2d5be342e77a4a662dc221a032dad",
+      "source_group": "Valk88",
+      "builtin_ga": 501.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "fadD",
+      "file": "hmm115/88/fadD.hmm",
+      "sha256": "c99a0fcadda6fe543de2aea09b7873d1ec003257091e7d5dab741c509c70e2d4",
+      "source_group": "Valk88",
+      "builtin_ga": 620.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "fadE",
+      "file": "hmm115/88/fadE.hmm",
+      "sha256": "24bb6cc5a1f7b14d96c0a8cae891837c7c93a84ed534919bbed45e3b43760c48",
+      "source_group": "Valk88",
+      "builtin_ga": 741.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "fadH",
+      "file": "hmm115/88/fadH.hmm",
+      "sha256": "901c09cfa10e37501261170e5066c3a04e81c6d003b7842f7510df9dd189c208",
+      "source_group": "Valk88",
+      "builtin_ga": 375.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "fadI",
+      "file": "hmm115/88/fadI.hmm",
+      "sha256": "4c33c472a68b184dfc43f47fbad854b85489ceb447e937a97decf34b3ed6c98f",
+      "source_group": "Valk88",
+      "builtin_ga": 458.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "fadK",
+      "file": "hmm115/88/fadK.hmm",
+      "sha256": "bd5790bcad2ca4990d1150208989c1e4246a8458f71b8972dd411c90bf8d7780",
+      "source_group": "Valk88",
+      "builtin_ga": 525.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "fadL",
+      "file": "hmm115/88/fadL.hmm",
+      "sha256": "a9f7dfc7f0fa36f7e6b1a758ed57a6177e227100fff4039d64d68c3400dd6d57",
+      "source_group": "Valk88",
+      "builtin_ga": 382.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "fakA",
+      "file": "hmm115/88/fakA.hmm",
+      "sha256": "8efa148f01d7c76b246c5d4ab45807d00331b5a140a3139f618ee1bed62b7692",
+      "source_group": "Valk88",
+      "builtin_ga": 321.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "fakB2",
+      "file": "hmm115/88/fakB2.hmm",
+      "sha256": "437c9f6d6d6cb00ff9befad718b8d1dba23617860354395302ae101447ab8737",
+      "source_group": "Valk88",
+      "builtin_ga": 253.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "frhD",
+      "file": "hmm115/88/frhD.hmm",
+      "sha256": "dafe18a2c6c60c700d051932bae945c6b5d724a5e930d899b74137d9c46bb12a",
+      "source_group": "Valk88",
+      "builtin_ga": 117.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "gadA",
+      "file": "hmm115/88/gadA.hmm",
+      "sha256": "2518253cd5ad7c8b1cf01c1f1b5d4c224d7d7b06fb64b070254a6da537578b58",
+      "source_group": "Valk88",
+      "builtin_ga": 249.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "glcB",
+      "file": "hmm115/88/glcB.hmm",
+      "sha256": "33cb6c0407b9d129b4d32ee328e342bc253202e481ddad38040ced3952166b2d",
+      "source_group": "Valk88",
+      "builtin_ga": 112.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "gldA",
+      "file": "hmm115/88/gldA.hmm",
+      "sha256": "95e67f213cea36268f3a222c0e866a7749c414f18f8e2c198c831b81532d9eaf",
+      "source_group": "Valk88",
+      "builtin_ga": 390.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "glpA",
+      "file": "hmm115/88/glpA.hmm",
+      "sha256": "49b8abce888a6e61388d7967d82aa72c35c45488dcc6749ebc7741b20392e2a9",
+      "source_group": "Valk88",
+      "builtin_ga": 579.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "glpB",
+      "file": "hmm115/88/glpB.hmm",
+      "sha256": "9031de61ee83d823c00d3e47c033b3d83091100050c68a7edb024867648080ce",
+      "source_group": "Valk88",
+      "builtin_ga": 343.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "glpC",
+      "file": "hmm115/88/glpC.hmm",
+      "sha256": "5b9b6c50c2976e326bea8abbf5d97adf99ef73ba8a3d01077a508c6c391100c6",
+      "source_group": "Valk88",
+      "builtin_ga": 323.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "glpD",
+      "file": "hmm115/88/glpD.hmm",
+      "sha256": "eaf672732f0330b753c89562de2958d80aa65a47d8c93af8e636f78fb497796c",
+      "source_group": "Valk88",
+      "builtin_ga": 513.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "glpK",
+      "file": "hmm115/88/glpK.hmm",
+      "sha256": "cc37a382531b321190a34d9366a1b72a5d9aabbc2efc4b1fccf9e91643998802",
+      "source_group": "Valk88",
+      "builtin_ga": 524.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "hypS",
+      "file": "hmm115/88/hypS.hmm",
+      "sha256": "b04e87de617a9939a585be7a3b025c4ceeffd27f844ce5233e73a70a39e2170b",
+      "source_group": "Valk88",
+      "builtin_ga": 206.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "ismA",
+      "file": "hmm115/88/ismA.hmm",
+      "sha256": "7f0a7dc3b3b4721165bf4234af1bc40587eafa2478d35e3a3f7a275d9a6545f4",
+      "source_group": "Valk88",
+      "builtin_ga": 229.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "kstD",
+      "file": "hmm115/88/kstD.hmm",
+      "sha256": "ca99985eeff29c9278b6060a7d0cf4c9235cef11e88446f0a7fbdeaf10d03085",
+      "source_group": "Valk88",
+      "builtin_ga": 392.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "mdh",
+      "file": "hmm115/88/mdh.hmm",
+      "sha256": "7b851c95b14c73b0218942a4ebcabd13a25b1ca16f612a430e88318ac5578e51",
+      "source_group": "Valk88",
+      "builtin_ga": 307.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "menA",
+      "file": "hmm115/88/menA.hmm",
+      "sha256": "7edc7da8038b70643f97fea836731e5fb8caf5c6efec0ddad5c58ce25cfeb622",
+      "source_group": "Valk88",
+      "builtin_ga": 200.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "menB",
+      "file": "hmm115/88/menB.hmm",
+      "sha256": "bbd19ba240ff608e3161ca7dd12839c67bb1f267bbdf23e7e8ce3a77756014a0",
+      "source_group": "Valk88",
+      "builtin_ga": 264.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "menC",
+      "file": "hmm115/88/menC.hmm",
+      "sha256": "ea91353e63b15c247ebf1a2cbf086b1f3b48403cfb71f29155bb17d6a088fa96",
+      "source_group": "Valk88",
+      "builtin_ga": 353.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "menE",
+      "file": "hmm115/88/menE.hmm",
+      "sha256": "2e5d725da40a81813837691d06ffd436dec686f1cfeae47f28cb4a56d2935989",
+      "source_group": "Valk88",
+      "builtin_ga": 361.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "mqnC",
+      "file": "hmm115/88/mqnC.hmm",
+      "sha256": "f9dbbfc24103801a2f812e01dfc54e3b5f81943a454574de89530279748b52e5",
+      "source_group": "Valk88",
+      "builtin_ga": 291.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "narG_eco",
+      "file": "hmm115/88/narG_eco.hmm",
+      "sha256": "92afdfdc2e96aaa94a227a8de15d8074c88895fedad3fde7a5cc8c62eea40d93",
+      "source_group": "Valk88",
+      "builtin_ga": 552.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "narI",
+      "file": "hmm115/88/narI.hmm",
+      "sha256": "477403b558c8ed33aaf947ad501c6506c4028d447b00b4a95723a607be0537e0",
+      "source_group": "Valk88",
+      "builtin_ga": 1279.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "narI_eco",
+      "file": "hmm115/88/narI_eco.hmm",
+      "sha256": "652e1ad73e7ee29947a078f9ec02238e2a0c35768ada6a72d3f7a56e81bdea57",
+      "source_group": "Valk88",
+      "builtin_ga": 308.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nqrE",
+      "file": "hmm115/88/nqrE.hmm",
+      "sha256": "286ce06c550b078213b03a27091ef9bc39fe29c101042121f3a0a5b29efd5ddf",
+      "source_group": "Valk88",
+      "builtin_ga": 261.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nqrF",
+      "file": "hmm115/88/nqrF.hmm",
+      "sha256": "3f213b88a9a321c12687f9e2b4047b4d6cb7388201d4a3ee04046e197e2caa5a",
+      "source_group": "Valk88",
+      "builtin_ga": 240.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nqr_j1",
+      "file": "hmm115/88/nqr_j1.hmm",
+      "sha256": "545312ccec2acf7ffce4b3dbfe49f7b093c2ab0f262449a7ca297ffc53a41ebe",
+      "source_group": "Valk88",
+      "builtin_ga": 369.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nqr_j2",
+      "file": "hmm115/88/nqr_j2.hmm",
+      "sha256": "2827e11c735dfabaef019e5121bc5b3c800aad85214190d31a506ec39c13679d",
+      "source_group": "Valk88",
+      "builtin_ga": 406.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nqr_j3",
+      "file": "hmm115/88/nqr_j3.hmm",
+      "sha256": "10838733eafe1dd6bb9385875e4c197914acd8195c61a6d0b09a8cd5a3995290",
+      "source_group": "Valk88",
+      "builtin_ga": 166.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nqr_j4",
+      "file": "hmm115/88/nqr_j4.hmm",
+      "sha256": "f80bc2b3c0116ff46648f3f11e547b5df733dd20f888eb6509f3486c24455a9e",
+      "source_group": "Valk88",
+      "builtin_ga": 256.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nuoH",
+      "file": "hmm115/88/nuoH.hmm",
+      "sha256": "dac0d70f2092961f2a8db5c794b13b66b83d9dcc6c38b2597ae2942d6e13950e",
+      "source_group": "Valk88",
+      "builtin_ga": 363.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nuoK",
+      "file": "hmm115/88/nuoK.hmm",
+      "sha256": "21cc2ff4ed88b9a4fd8dfc2ff80eb7bd6be98eb22e1226487d8476fd4c066d82",
+      "source_group": "Valk88",
+      "builtin_ga": 95.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nuoL",
+      "file": "hmm115/88/nuoL.hmm",
+      "sha256": "2b8d7af22121ebcde012ec8da1d6b6058182659e97c42ab87c12d9355e7270e1",
+      "source_group": "Valk88",
+      "builtin_ga": 539.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nuo_j1",
+      "file": "hmm115/88/nuo_j1.hmm",
+      "sha256": "8b5d0d0c0558583ce07270d8fff8396f1d5241bf0257ceaa0ecd108bc4bc0cc0",
+      "source_group": "Valk88",
+      "builtin_ga": 435.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nuo_j10",
+      "file": "hmm115/88/nuo_j10.hmm",
+      "sha256": "d93105b75f0afd18b231a618c4f0f4fb207c58859c31cf496baa278bdf84b5c5",
+      "source_group": "Valk88",
+      "builtin_ga": 62.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nuo_j11",
+      "file": "hmm115/88/nuo_j11.hmm",
+      "sha256": "d5f32097d402f2d7cd7716dc5ee7fa7bf2c0d141bd19c7ca405f1dca8de7d1d7",
+      "source_group": "Valk88",
+      "builtin_ga": 123.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nuo_j2",
+      "file": "hmm115/88/nuo_j2.hmm",
+      "sha256": "e02381f341dfef8575c5b38d6ce077ecd79a00e453947140c0f3493b72fb623b",
+      "source_group": "Valk88",
+      "builtin_ga": 351.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nuo_j5",
+      "file": "hmm115/88/nuo_j5.hmm",
+      "sha256": "61cc1b603a19fa3cd03067996426a58181975cc0fb15d34e0acbf5424a50b5f7",
+      "source_group": "Valk88",
+      "builtin_ga": 95.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nuo_j6",
+      "file": "hmm115/88/nuo_j6.hmm",
+      "sha256": "08f9e0d3c10be55dd55326abc6d151dcfdc6e5c50c24d7b3dc09d6fcd9e136bf",
+      "source_group": "Valk88",
+      "builtin_ga": 114.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nuo_j8",
+      "file": "hmm115/88/nuo_j8.hmm",
+      "sha256": "7f285851fafe4c72bd266bc55c5170726555f75074dd21a499e52c2d61b278ee",
+      "source_group": "Valk88",
+      "builtin_ga": 385.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "nuo_j9",
+      "file": "hmm115/88/nuo_j9.hmm",
+      "sha256": "b94f2c10faf3631e6097928a109b6e7584658bdf917b9f3170ad323df4537059",
+      "source_group": "Valk88",
+      "builtin_ga": 193.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "ribE",
+      "file": "hmm115/88/ribE.hmm",
+      "sha256": "1cec44a460277bc5ba1ac449612b9672130ddee5d791674bfc1ecc322a3e7b90",
+      "source_group": "Valk88",
+      "builtin_ga": 103.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "sdhA",
+      "file": "hmm115/88/sdhA.hmm",
+      "sha256": "7dedae5d4b9732d81e4c7f3aaac760bea17a0a64c7df7c1cfa861b6476252a60",
+      "source_group": "Valk88",
+      "builtin_ga": 608.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "tpiA",
+      "file": "hmm115/88/tpiA.hmm",
+      "sha256": "2fa5de59613d7ce3897fba42134b22ac11cbc2fb311ac90c06632b65714e3c1c",
+      "source_group": "Valk88",
+      "builtin_ga": 212.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "yoaE",
+      "file": "hmm115/88/yoaE.hmm",
+      "sha256": "2a69e2e52e2e5fa3d2c64cbe0f014389036919b5e6f6f223e0f791c9ddd99bd2",
+      "source_group": "Valk88",
+      "builtin_ga": 589.0,
+      "threshold_rule": "hmmscan --cut_ga (model-specific GA; TC/NC equal GA, not independent cutoffs)"
+    },
+    {
+      "name": "12ahsdh_final",
+      "file": "hmm115/27/12ahsdh_final.hmm",
+      "sha256": "1fcc2d1f4910fc14cac9e13b314a9a28e0f0777c14b411db839c12ff90c5afe2",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "12bhsdh_final",
+      "file": "hmm115/27/12bhsdh_final.hmm",
+      "sha256": "bd03c8cbd253c2baec23ba3a90778474800841e4f22b38702dd2472ee5379fc5",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "3ahsdh_nadh_final",
+      "file": "hmm115/27/3ahsdh_nadh_final.hmm",
+      "sha256": "394318dd12b759bde1164eaa94f173be93868fd0a1ffbf918ba9833e0cd97479",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "3ahsdh_nadph_final",
+      "file": "hmm115/27/3ahsdh_nadph_final.hmm",
+      "sha256": "0ae1e4865a126d4296f512c530ad3d4baef6533c3bbf208944f4b81367ec9680",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "3ahsdh_steroid_final",
+      "file": "hmm115/27/3ahsdh_steroid_final.hmm",
+      "sha256": "f267417de0f6599fed13e2bf34e1354098e677f80cbdac433f39fe18233a7796",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "3bhsdh_nadh_final",
+      "file": "hmm115/27/3bhsdh_nadh_final.hmm",
+      "sha256": "eee57e30178fe68eeb0ffb66f9cb3f7a998b547b08f03ad360f362b3e5da8d6a",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "3bhsdh_nadph_final",
+      "file": "hmm115/27/3bhsdh_nadph_final.hmm",
+      "sha256": "f696dcf1671f862e56f49ccd8b8fae3fdb78b0a67f772585a67dcfa79263ac3b",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "7ahsdh_nadh_final",
+      "file": "hmm115/27/7ahsdh_nadh_final.hmm",
+      "sha256": "c2cb0efd4f17d4e6ab73c44057b3d7055295713fd452a50813e23b2512a86646",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "7ahsdh_nadh_nonsteroidal_final",
+      "file": "hmm115/27/7ahsdh_nadh_nonsteroidal_final.hmm",
+      "sha256": "77dbe2d4a109acd62bafc10afaffb81365b93681b015ba7a38e5b0cfed8f9d68",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "7ahsdh_nadph_final",
+      "file": "hmm115/27/7ahsdh_nadph_final.hmm",
+      "sha256": "d3b666da23018a117f84cb1746cce052872b51ccf7fe179c656331369963881d",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "7bhsdh_final",
+      "file": "hmm115/27/7bhsdh_final.hmm",
+      "sha256": "8e4a7d94f0c5328b55973e8a4e43fa19e5b3516af0abe5e4a55045511b104e87",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BSH_g_final",
+      "file": "hmm115/27/BSH_g_final.hmm",
+      "sha256": "327030f0ca0cc5537fa297813145c10088e6b20cae00f8ae838c2a381767e7c3",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BSH_t_final",
+      "file": "hmm115/27/BSH_t_final.hmm",
+      "sha256": "3c171c9eaf089aadfe2339931308ee4d557157638d4d73173c821da5413b9f01",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiA1_final",
+      "file": "hmm115/27/BaiA1_final.hmm",
+      "sha256": "1a59d3abdf96a93919675ef493fa08eac9c43c4c8f96a0f629fa9fea2fe4ac7d",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiA2_final",
+      "file": "hmm115/27/BaiA2_final.hmm",
+      "sha256": "92a86303b7e9b11ce7aa0d973e61c2e3b8ff8f8bc580711a3538e1a9d6b6dd5f",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiB_final",
+      "file": "hmm115/27/BaiB_final.hmm",
+      "sha256": "eb1aee85407604b4da7c6bce7a7b4bfc27d7aa5166d7d15bba3bf02120f1a066",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiCD_final",
+      "file": "hmm115/27/BaiCD_final.hmm",
+      "sha256": "18308f29232392f3c4e55b6d3bc7a8812f96a0c1963277baeeec8f714f677b4f",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiE_final",
+      "file": "hmm115/27/BaiE_final.hmm",
+      "sha256": "b5db1d6b4903e1dc029ec22426c62fc585c405169fd344180fa2cb0482bc773a",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiF_final",
+      "file": "hmm115/27/BaiF_final.hmm",
+      "sha256": "8c0114023c6cc0d78ed7e37a8f674f0cf24b8da42c697700468e735100a5b74f",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiG_final",
+      "file": "hmm115/27/BaiG_final.hmm",
+      "sha256": "fbe73fa8db6c737f8700d034c036cc28cfcae072d75a0c455a1e08ea853e42da",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiH_final",
+      "file": "hmm115/27/BaiH_final.hmm",
+      "sha256": "7900a6e0932b15f61de9436301a747ca7bf8dbeb0114aa965950876951fd28b5",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiI_final",
+      "file": "hmm115/27/BaiI_final.hmm",
+      "sha256": "42c2edf4a9f043d3e7116fee0ee2fadf6a33cd93ba4407b630f95e7ff5e90544",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiJ_final",
+      "file": "hmm115/27/BaiJ_final.hmm",
+      "sha256": "d8415e2d617717292d684d2a62d6c12cc808c5cc1a3e30f5a59e1e95eda611a0",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiK_final",
+      "file": "hmm115/27/BaiK_final.hmm",
+      "sha256": "8d24f450ea07dd9971e358858b68e473410208572f16d0b3e26b714b8fe60ca5",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiN_final",
+      "file": "hmm115/27/BaiN_final.hmm",
+      "sha256": "dc3a38b144fb11f036ead2d41707c31959b03af1b12c608b99cc22cc6fcad534",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiO_final",
+      "file": "hmm115/27/BaiO_final.hmm",
+      "sha256": "3bc3b786b956bc9086e44813c6ed862f16a3b2693293094762c2dcd71ab8a832",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    },
+    {
+      "name": "BaiP_final",
+      "file": "hmm115/27/BaiP_final.hmm",
+      "sha256": "fdef1b25f6f3828eb55822725766000c2aab6da5c69d775f2717f65e735dff75",
+      "source_group": "BileActome27",
+      "builtin_ga": null,
+      "threshold_rule": "E-value <= 1e-3 (no built-in GA/TC/NC)"
+    }
+  ]
+}

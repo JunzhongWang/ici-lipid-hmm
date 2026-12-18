@@ -1,0 +1,1516 @@
+{
+  "inputs": {
+    "gj_xlsx": {
+      "path": "/Users/junzhongwang/WorkBuddy/2026-12-01-16-05-55/output/2026-12-08-ici-lipidHMM/f1_probe/raw/gj_MOESM3_springer.xlsx",
+      "bytes": 2322312,
+      "sha256": "351889ed0ab92b0526227a779ed0fc54eefe1dc4040e42bb2cd9138c603d483c"
+    },
+    "gj_run": {
+      "path": "/Users/junzhongwang/WorkBuddy/2026-12-01-16-05-55/output/2026-12-08-ici-lipidHMM/f1_probe/raw/gj_erp134027_run.tsv",
+      "bytes": 12414,
+      "sha256": "93b0c219783a71e276f6ce268901c079604f61ab3e54784596ba3612abe6388f"
+    },
+    "zh_xlsx": {
+      "path": "/Users/junzhongwang/WorkBuddy/2026-12-01-16-05-55/output/2026-12-08-ici-lipidHMM/f1_probe/raw/zheng_MOESM8_ESM.xlsx",
+      "bytes": 19734,
+      "sha256": "43e5963c7479c713739ae17ca7b54102183286f85ebabe1ef98c6103d396d563"
+    },
+    "zh_run": {
+      "path": "/Users/junzhongwang/WorkBuddy/2026-12-01-16-05-55/output/2026-12-08-ici-lipidHMM/p0_probe/raw/ena_run_PRJNA505228.tsv",
+      "bytes": 13352,
+      "sha256": "bffbdc3c5dbe5a91961b1adc43ee55d9eee4fe6dbb5cb22da0cf24f3123d9ce1"
+    }
+  },
+  "gunjur": {
+    "patient_metadata_rows": 106,
+    "reads_qc_rows": 107,
+    "ena_runs_total": 107,
+    "BOR_distribution": {
+      "PD": 30,
+      "SD": 29,
+      "PR": 22,
+      "cPD": 21,
+      "CR": 4
+    },
+    "lane_with_sample_id": 106,
+    "lane_mapped_to_ena_run": 106,
+    "lane_unmapped": 0,
+    "unmapped_lane_examples": [],
+    "ena_runs_covered_by_metadata": 106,
+    "ena_runs_uncovered": [
+      "ERR12405951"
+    ],
+    "R_vs_PD_definition": "R = PR or CR; PD/cPD = progressive; SD separate (per paper Fig1b)",
+    "sample_mapping": [
+      {
+        "lane_id": "43404_1#9",
+        "sample_id": "Mib_aus11766170",
+        "run_accession": [
+          "ERR12405917"
+        ],
+        "BOR": "PD",
+        "PFS": 79,
+        "OS": 105,
+        "histology": "GYN",
+        "used": "10513624",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#60",
+        "sample_id": "Mib_aus11766269",
+        "run_accession": [
+          "ERR12405950"
+        ],
+        "BOR": "PD",
+        "PFS": 65,
+        "OS": 65,
+        "histology": "UGB",
+        "used": "12975654",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#69",
+        "sample_id": "Mib_aus11766171",
+        "run_accession": [
+          "ERR12405959"
+        ],
+        "BOR": "SD",
+        "PFS": 416,
+        "OS": 867,
+        "histology": "NEN",
+        "used": "9899883",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#64",
+        "sample_id": "Mib_aus11766164",
+        "run_accession": [
+          "ERR12405954"
+        ],
+        "BOR": "PD",
+        "PFS": 80,
+        "OS": 1337,
+        "histology": "GYN",
+        "used": "7883653",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#6",
+        "sample_id": "Mib_aus11766256",
+        "run_accession": [
+          "ERR12405914"
+        ],
+        "BOR": "PR",
+        "PFS": 714,
+        "OS": 714,
+        "histology": "NEN",
+        "used": "9188801",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#81",
+        "sample_id": "Mib_aus11766185",
+        "run_accession": [
+          "ERR12405971"
+        ],
+        "BOR": "SD",
+        "PFS": 136,
+        "OS": 557,
+        "histology": "UGB",
+        "used": "9059067",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#19",
+        "sample_id": "Mib_aus11766267",
+        "run_accession": [
+          "ERR12405927"
+        ],
+        "BOR": "SD",
+        "PFS": 167,
+        "OS": 287,
+        "histology": "NEN",
+        "used": "9173124",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#79",
+        "sample_id": "Mib_aus11766183",
+        "run_accession": [
+          "ERR12405969"
+        ],
+        "BOR": "cPD",
+        "PFS": 14,
+        "OS": 25,
+        "histology": "UGB",
+        "used": "8841128",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#88",
+        "sample_id": "Mib_aus11766194",
+        "run_accession": [
+          "ERR12405978"
+        ],
+        "BOR": "PR",
+        "PFS": 1164,
+        "OS": 1164,
+        "histology": "NEN",
+        "used": "9363263",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#75",
+        "sample_id": "Mib_aus11766178",
+        "run_accession": [
+          "ERR12405965"
+        ],
+        "BOR": "cPD",
+        "PFS": 18,
+        "OS": 39,
+        "histology": "GYN",
+        "used": "10218952",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#93",
+        "sample_id": "Mib_aus11766200",
+        "run_accession": [
+          "ERR12405983"
+        ],
+        "BOR": "SD",
+        "PFS": 338,
+        "OS": 645,
+        "histology": "NEN",
+        "used": "8721280",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#90",
+        "sample_id": "Mib_aus11766196",
+        "run_accession": [
+          "ERR12405980"
+        ],
+        "BOR": "PR",
+        "PFS": 301,
+        "OS": 960,
+        "histology": "NEN",
+        "used": "19989892",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#70",
+        "sample_id": "Mib_aus11766172",
+        "run_accession": [
+          "ERR12405960"
+        ],
+        "BOR": "CR",
+        "PFS": 1295,
+        "OS": 1295,
+        "histology": "GYN",
+        "used": "10394185",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#66",
+        "sample_id": "Mib_aus11766167",
+        "run_accession": [
+          "ERR12405956"
+        ],
+        "BOR": "PR",
+        "PFS": 1413,
+        "OS": 1413,
+        "histology": "NEN",
+        "used": "27176594",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#11",
+        "sample_id": "Mib_aus11766261",
+        "run_accession": [
+          "ERR12405919"
+        ],
+        "BOR": "PD",
+        "PFS": 77,
+        "OS": 201,
+        "histology": "GYN",
+        "used": "13063021",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#98",
+        "sample_id": "Mib_aus11766206",
+        "run_accession": [
+          "ERR12405988"
+        ],
+        "BOR": "cPD",
+        "PFS": 32,
+        "OS": 32,
+        "histology": "UGB",
+        "used": "8973954",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#25",
+        "sample_id": "Mib_aus11766221",
+        "run_accession": [
+          "ERR12405932"
+        ],
+        "BOR": "cPD",
+        "PFS": 17,
+        "OS": 17,
+        "histology": "UGB",
+        "used": "10116113",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#7",
+        "sample_id": "Mib_aus11766165",
+        "run_accession": [
+          "ERR12405915"
+        ],
+        "BOR": "CR",
+        "PFS": 1384,
+        "OS": 1384,
+        "histology": "NEN",
+        "used": "10436596",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#99",
+        "sample_id": "Mib_aus11766207",
+        "run_accession": [
+          "ERR12405989"
+        ],
+        "BOR": "cPD",
+        "PFS": 5,
+        "OS": 12,
+        "histology": "UGB",
+        "used": "9372418",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#74",
+        "sample_id": "Mib_aus11766177",
+        "run_accession": [
+          "ERR12405964"
+        ],
+        "BOR": "cPD",
+        "PFS": 73,
+        "OS": 77,
+        "histology": "GYN",
+        "used": "12824562",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#80",
+        "sample_id": "Mib_aus11766184",
+        "run_accession": [
+          "ERR12405970"
+        ],
+        "BOR": "PR",
+        "PFS": 210,
+        "OS": 1232,
+        "histology": "UGB",
+        "used": "10912857",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#5",
+        "sample_id": "Mib_aus11766162",
+        "run_accession": [
+          "ERR12405913"
+        ],
+        "BOR": "cPD",
+        "PFS": 31,
+        "OS": 54,
+        "histology": "UGB",
+        "used": "9061203",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#73",
+        "sample_id": "Mib_aus11766176",
+        "run_accession": [
+          "ERR12405963"
+        ],
+        "BOR": "SD",
+        "PFS": 74,
+        "OS": 807,
+        "histology": "GYN",
+        "used": "11492098",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#111",
+        "sample_id": "Mib_aus11766230",
+        "run_accession": [
+          "ERR12406001"
+        ],
+        "BOR": "PD",
+        "PFS": 78,
+        "OS": 159,
+        "histology": "UGB",
+        "used": "9433306",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#109",
+        "sample_id": "Mib_aus11766226",
+        "run_accession": [
+          "ERR12405999"
+        ],
+        "BOR": "PD",
+        "PFS": 77,
+        "OS": 469,
+        "histology": "UGB",
+        "used": "11217752",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#95",
+        "sample_id": "Mib_aus11766202",
+        "run_accession": [
+          "ERR12405985"
+        ],
+        "BOR": "PR",
+        "PFS": 560,
+        "OS": 1090,
+        "histology": "GYN",
+        "used": "9908080",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#15",
+        "sample_id": "Mib_aus11766265",
+        "run_accession": [
+          "ERR12405923"
+        ],
+        "BOR": "SD",
+        "PFS": 83,
+        "OS": 672,
+        "histology": "NEN",
+        "used": "12661287",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#101",
+        "sample_id": "Mib_aus11766209",
+        "run_accession": [
+          "ERR12405991"
+        ],
+        "BOR": "PD",
+        "PFS": 84,
+        "OS": 204,
+        "histology": "UGB",
+        "used": "13776486",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#13",
+        "sample_id": "Mib_aus11766182",
+        "run_accession": [
+          "ERR12405921"
+        ],
+        "BOR": "SD",
+        "PFS": 210,
+        "OS": 534,
+        "histology": "GYN",
+        "used": "10761041",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#83",
+        "sample_id": "Mib_aus11766188",
+        "run_accession": [
+          "ERR12405973"
+        ],
+        "BOR": "PR",
+        "PFS": 524,
+        "OS": 582,
+        "histology": "UGB",
+        "used": "10392709",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#91",
+        "sample_id": "Mib_aus11766198",
+        "run_accession": [
+          "ERR12405981"
+        ],
+        "BOR": "CR",
+        "PFS": 1213,
+        "OS": 1213,
+        "histology": "NEN",
+        "used": "9640564",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#47",
+        "sample_id": "Mib_aus11766248",
+        "run_accession": [
+          "ERR12405943"
+        ],
+        "BOR": "SD",
+        "PFS": 369,
+        "OS": 436,
+        "histology": "GYN",
+        "used": "14493785",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#96",
+        "sample_id": "Mib_aus11766203",
+        "run_accession": [
+          "ERR12405986"
+        ],
+        "BOR": "cPD",
+        "PFS": 66,
+        "OS": 73,
+        "histology": "NEN",
+        "used": "8623837",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#63",
+        "sample_id": "Mib_aus11766163",
+        "run_accession": [
+          "ERR12405953"
+        ],
+        "BOR": "PD",
+        "PFS": 75,
+        "OS": 414,
+        "histology": "NEN",
+        "used": "8735456",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#100",
+        "sample_id": "Mib_aus11766208",
+        "run_accession": [
+          "ERR12405990"
+        ],
+        "BOR": "SD",
+        "PFS": 213,
+        "OS": 797,
+        "histology": "GYN",
+        "used": "13093954",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#125",
+        "sample_id": "Mib_aus11766252",
+        "run_accession": [
+          "ERR12406015"
+        ],
+        "BOR": "cPD",
+        "PFS": 63,
+        "OS": 114,
+        "histology": "GYN",
+        "used": "11263015",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#14",
+        "sample_id": "Mib_aus11766263",
+        "run_accession": [
+          "ERR12405922"
+        ],
+        "BOR": "SD",
+        "PFS": 291,
+        "OS": 665,
+        "histology": "NEN",
+        "used": "10016405",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#106",
+        "sample_id": "Mib_aus11766215",
+        "run_accession": [
+          "ERR12405996"
+        ],
+        "BOR": "PD",
+        "PFS": 41,
+        "OS": 173,
+        "histology": "GYN",
+        "used": "11203839",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#116",
+        "sample_id": "Mib_aus11766238",
+        "run_accession": [
+          "ERR12406006"
+        ],
+        "BOR": "PD",
+        "PFS": 83,
+        "OS": 749,
+        "histology": "NEN",
+        "used": "8645953",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#107",
+        "sample_id": "Mib_aus11766217",
+        "run_accession": [
+          "ERR12405997"
+        ],
+        "BOR": "PR",
+        "PFS": 133,
+        "OS": 469,
+        "histology": "UGB",
+        "used": "10075403",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#18",
+        "sample_id": "Mib_aus11766266",
+        "run_accession": [
+          "ERR12405926"
+        ],
+        "BOR": "PD",
+        "PFS": 87,
+        "OS": 98,
+        "histology": "UGB",
+        "used": "9726331",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#94",
+        "sample_id": "Mib_aus11766201",
+        "run_accession": [
+          "ERR12405984"
+        ],
+        "BOR": "PR",
+        "PFS": 153,
+        "OS": 473,
+        "histology": "GYN",
+        "used": "8871312",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#102",
+        "sample_id": "Mib_aus11766210",
+        "run_accession": [
+          "ERR12405992"
+        ],
+        "BOR": "PR",
+        "PFS": 1009,
+        "OS": 1009,
+        "histology": "UGB",
+        "used": "9490207",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#21",
+        "sample_id": "Mib_aus11766218",
+        "run_accession": [
+          "ERR12405929"
+        ],
+        "BOR": "PD",
+        "PFS": 80,
+        "OS": 163,
+        "histology": "UGB",
+        "used": "12017223",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#3",
+        "sample_id": "Mib_aus11766161",
+        "run_accession": [
+          "ERR12405911"
+        ],
+        "BOR": "SD",
+        "PFS": 76,
+        "OS": 550,
+        "histology": "NEN",
+        "used": "11162850",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#58",
+        "sample_id": "Mib_aus11766262",
+        "run_accession": [
+          "ERR12405948"
+        ],
+        "BOR": "SD",
+        "PFS": 396,
+        "OS": 396,
+        "histology": "NEN",
+        "used": "7561327",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#119",
+        "sample_id": "Mib_aus11766242",
+        "run_accession": [
+          "ERR12406009"
+        ],
+        "BOR": "PR",
+        "PFS": 798,
+        "OS": 798,
+        "histology": "GYN",
+        "used": "10635181",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#110",
+        "sample_id": "Mib_aus11766229",
+        "run_accession": [
+          "ERR12406000"
+        ],
+        "BOR": "PD",
+        "PFS": 84,
+        "OS": 609,
+        "histology": "GYN",
+        "used": "9730224",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#22",
+        "sample_id": "Mib_aus11766268",
+        "run_accession": [
+          "ERR12405930"
+        ],
+        "BOR": "SD",
+        "PFS": 79,
+        "OS": 744,
+        "histology": "NEN",
+        "used": "8958128",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#68",
+        "sample_id": "Mib_aus11766169",
+        "run_accession": [
+          "ERR12405958"
+        ],
+        "BOR": "SD",
+        "PFS": 244,
+        "OS": 1368,
+        "histology": "GYN",
+        "used": "14618423",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#8",
+        "sample_id": "Mib_aus11766257",
+        "run_accession": [
+          "ERR12405916"
+        ],
+        "BOR": "cPD",
+        "PFS": 39,
+        "OS": 172,
+        "histology": "NEN",
+        "used": "8911247",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#37",
+        "sample_id": "Mib_aus11766231",
+        "run_accession": [
+          "ERR12405938"
+        ],
+        "BOR": "PR",
+        "PFS": 928,
+        "OS": 928,
+        "histology": "GYN",
+        "used": "11788584",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#39",
+        "sample_id": "Mib_aus11766233",
+        "run_accession": [
+          "ERR12405939"
+        ],
+        "BOR": "cPD",
+        "PFS": 18,
+        "OS": 18,
+        "histology": "UGB",
+        "used": "10803652",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#54",
+        "sample_id": "Mib_aus11766259",
+        "run_accession": [
+          "ERR12405946"
+        ],
+        "BOR": "PD",
+        "PFS": 84,
+        "OS": 686,
+        "histology": "GYN",
+        "used": "10322117",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#122",
+        "sample_id": "Mib_aus11766245",
+        "run_accession": [
+          "ERR12406012"
+        ],
+        "BOR": "SD",
+        "PFS": 136,
+        "OS": 277,
+        "histology": "UGB",
+        "used": "10246344",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#20",
+        "sample_id": "Mib_aus11766213",
+        "run_accession": [
+          "ERR12405928"
+        ],
+        "BOR": "PD",
+        "PFS": 83,
+        "OS": 401,
+        "histology": "GYN",
+        "used": "9321605",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#104",
+        "sample_id": "Mib_aus11766212",
+        "run_accession": [
+          "ERR12405994"
+        ],
+        "BOR": "cPD",
+        "PFS": 43,
+        "OS": 49,
+        "histology": "UGB",
+        "used": "9645415",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#4",
+        "sample_id": "Mib_aus11766255",
+        "run_accession": [
+          "ERR12405912"
+        ],
+        "BOR": "PR",
+        "PFS": 253,
+        "OS": 403,
+        "histology": "UGB",
+        "used": "9856353",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#51",
+        "sample_id": "Mib_aus11766250",
+        "run_accession": [
+          "ERR12405945"
+        ],
+        "BOR": "cPD",
+        "PFS": 31,
+        "OS": 31,
+        "histology": "GYN",
+        "used": "9526940",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#78",
+        "sample_id": "Mib_aus11766181",
+        "run_accession": [
+          "ERR12405968"
+        ],
+        "BOR": "PR",
+        "PFS": 1282,
+        "OS": 1282,
+        "histology": "UGB",
+        "used": "10261537",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#113",
+        "sample_id": "Mib_aus11766234",
+        "run_accession": [
+          "ERR12406003"
+        ],
+        "BOR": "PR",
+        "PFS": 203,
+        "OS": 883,
+        "histology": "GYN",
+        "used": "8246010",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#76",
+        "sample_id": "Mib_aus11766179",
+        "run_accession": [
+          "ERR12405966"
+        ],
+        "BOR": "SD",
+        "PFS": 170,
+        "OS": 1304,
+        "histology": "GYN",
+        "used": "10886513",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#32",
+        "sample_id": "Mib_aus11766225",
+        "run_accession": [
+          "ERR12405935"
+        ],
+        "BOR": "SD",
+        "PFS": 862,
+        "OS": 862,
+        "histology": "GYN",
+        "used": "9798843",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#12",
+        "sample_id": "Mib_aus11766174",
+        "run_accession": [
+          "ERR12405920"
+        ],
+        "BOR": "cPD",
+        "PFS": 24,
+        "OS": 24,
+        "histology": "UGB",
+        "used": "10296317",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#108",
+        "sample_id": "Mib_aus11766219",
+        "run_accession": [
+          "ERR12405998"
+        ],
+        "BOR": "SD",
+        "PFS": 267,
+        "OS": 675,
+        "histology": "UGB",
+        "used": "10934754",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#17",
+        "sample_id": "Mib_aus11766205",
+        "run_accession": [
+          "ERR12405925"
+        ],
+        "BOR": "PD",
+        "PFS": 83,
+        "OS": 340,
+        "histology": "UGB",
+        "used": "9051518",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#59",
+        "sample_id": "Mib_aus11766264",
+        "run_accession": [
+          "ERR12405949"
+        ],
+        "BOR": "cPD",
+        "PFS": 22,
+        "OS": 22,
+        "histology": "NEN",
+        "used": "12785427",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#97",
+        "sample_id": "Mib_aus11766204",
+        "run_accession": [
+          "ERR12405987"
+        ],
+        "BOR": "SD",
+        "PFS": 180,
+        "OS": 1063,
+        "histology": "NEN",
+        "used": "7992083",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#118",
+        "sample_id": "Mib_aus11766241",
+        "run_accession": [
+          "ERR12406008"
+        ],
+        "BOR": "PD",
+        "PFS": 83,
+        "OS": 161,
+        "histology": "GYN",
+        "used": "9250947",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#92",
+        "sample_id": "Mib_aus11766199",
+        "run_accession": [
+          "ERR12405982"
+        ],
+        "BOR": "PR",
+        "PFS": 255,
+        "OS": 646,
+        "histology": "UGB",
+        "used": "10958354",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#43",
+        "sample_id": "Mib_aus11766240",
+        "run_accession": [
+          "ERR12405941"
+        ],
+        "BOR": "cPD",
+        "PFS": 29,
+        "OS": 30,
+        "histology": "UGB",
+        "used": "8537008",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#2",
+        "sample_id": "Mib_aus11766159",
+        "run_accession": [
+          "ERR12405910"
+        ],
+        "BOR": "PD",
+        "PFS": 85,
+        "OS": 558,
+        "histology": "UGB",
+        "used": "11995290",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#29",
+        "sample_id": "Mib_aus11766224",
+        "run_accession": [
+          "ERR12405934"
+        ],
+        "BOR": "PD",
+        "PFS": 77,
+        "OS": 130,
+        "histology": "UGB",
+        "used": "11398148",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#65",
+        "sample_id": "Mib_aus11766166",
+        "run_accession": [
+          "ERR12405955"
+        ],
+        "BOR": "CR",
+        "PFS": 708,
+        "OS": 1345,
+        "histology": "GYN",
+        "used": "9788807",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#103",
+        "sample_id": "Mib_aus11766211",
+        "run_accession": [
+          "ERR12405993"
+        ],
+        "BOR": "PD",
+        "PFS": 70,
+        "OS": 1005,
+        "histology": "NEN",
+        "used": "11221230",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#16",
+        "sample_id": "Mib_aus11766197",
+        "run_accession": [
+          "ERR12405924"
+        ],
+        "BOR": "cPD",
+        "PFS": 23,
+        "OS": 27,
+        "histology": "NEN",
+        "used": "9095395",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#112",
+        "sample_id": "Mib_aus11766232",
+        "run_accession": [
+          "ERR12406002"
+        ],
+        "BOR": "SD",
+        "PFS": 103,
+        "OS": 257,
+        "histology": "UGB",
+        "used": "11532593",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#124",
+        "sample_id": "Mib_aus11766251",
+        "run_accession": [
+          "ERR12406014"
+        ],
+        "BOR": "PR",
+        "PFS": 834,
+        "OS": 834,
+        "histology": "NEN",
+        "used": "9495913",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#55",
+        "sample_id": "Mib_aus11766260",
+        "run_accession": [
+          "ERR12405947"
+        ],
+        "BOR": "PD",
+        "PFS": 81,
+        "OS": 530,
+        "histology": "NEN",
+        "used": "10112135",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#50",
+        "sample_id": "Mib_aus11766249",
+        "run_accession": [
+          "ERR12405944"
+        ],
+        "BOR": "PR",
+        "PFS": 811,
+        "OS": 811,
+        "histology": "GYN",
+        "used": "8477266",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#46",
+        "sample_id": "Mib_aus11766246",
+        "run_accession": [
+          "ERR12405942"
+        ],
+        "BOR": "SD",
+        "PFS": 78,
+        "OS": 827,
+        "histology": "GYN",
+        "used": "15381596",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#42",
+        "sample_id": "Mib_aus11766237",
+        "run_accession": [
+          "ERR12405940"
+        ],
+        "BOR": "cPD",
+        "PFS": 21,
+        "OS": 28,
+        "histology": "NEN",
+        "used": "9645049",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#123",
+        "sample_id": "Mib_aus11766247",
+        "run_accession": [
+          "ERR12406013"
+        ],
+        "BOR": "PD",
+        "PFS": 80,
+        "OS": 104,
+        "histology": "GYN",
+        "used": "9702622",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#115",
+        "sample_id": "Mib_aus11766236",
+        "run_accession": [
+          "ERR12406005"
+        ],
+        "BOR": "SD",
+        "PFS": 687,
+        "OS": 752,
+        "histology": "NEN",
+        "used": "9829814",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#28",
+        "sample_id": "Mib_aus11766222",
+        "run_accession": [
+          "ERR12405933"
+        ],
+        "BOR": "cPD",
+        "PFS": 41,
+        "OS": 41,
+        "histology": "UGB",
+        "used": "11680092",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#33",
+        "sample_id": "Mib_aus11766227",
+        "run_accession": [
+          "ERR12405936"
+        ],
+        "BOR": "cPD",
+        "PFS": 49,
+        "OS": 70,
+        "histology": "GYN",
+        "used": "4585740",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#120",
+        "sample_id": "Mib_aus11766243",
+        "run_accession": [
+          "ERR12406010"
+        ],
+        "BOR": "cPD",
+        "PFS": 22,
+        "OS": 22,
+        "histology": "GYN",
+        "used": "10408282",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#87",
+        "sample_id": "Mib_aus11766193",
+        "run_accession": [
+          "ERR12405977"
+        ],
+        "BOR": "PD",
+        "PFS": 31,
+        "OS": 54,
+        "histology": "GYN",
+        "used": "10478447",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#71",
+        "sample_id": "Mib_aus11766173",
+        "run_accession": [
+          "ERR12405961"
+        ],
+        "BOR": "PD",
+        "PFS": 79,
+        "OS": 711,
+        "histology": "NEN",
+        "used": "10584807",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#117",
+        "sample_id": "Mib_aus11766239",
+        "run_accession": [
+          "ERR12406007"
+        ],
+        "BOR": "PD",
+        "PFS": 75,
+        "OS": 187,
+        "histology": "GYN",
+        "used": "13590686",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#84",
+        "sample_id": "Mib_aus11766189",
+        "run_accession": [
+          "ERR12405974"
+        ],
+        "BOR": "PD",
+        "PFS": 92,
+        "OS": 118,
+        "histology": "UGB",
+        "used": "15518420",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#72",
+        "sample_id": "Mib_aus11766175",
+        "run_accession": [
+          "ERR12405962"
+        ],
+        "BOR": "PR",
+        "PFS": 1318,
+        "OS": 1318,
+        "histology": "UGB",
+        "used": "8832731",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#24",
+        "sample_id": "Mib_aus11766220",
+        "run_accession": [
+          "ERR12405931"
+        ],
+        "BOR": "SD",
+        "PFS": 142,
+        "OS": 160,
+        "histology": "UGB",
+        "used": "10664569",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#77",
+        "sample_id": "Mib_aus11766180",
+        "run_accession": [
+          "ERR12405967"
+        ],
+        "BOR": "PR",
+        "PFS": 368,
+        "OS": 776,
+        "histology": "GYN",
+        "used": "10033772",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#1",
+        "sample_id": "Mib_aus11766253",
+        "run_accession": [
+          "ERR12405909"
+        ],
+        "BOR": "PD",
+        "PFS": 78,
+        "OS": 151,
+        "histology": "GYN",
+        "used": "12569628",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#105",
+        "sample_id": "Mib_aus11766214",
+        "run_accession": [
+          "ERR12405995"
+        ],
+        "BOR": "PD",
+        "PFS": 45,
+        "OS": 64,
+        "histology": "UGB",
+        "used": "8961861",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#62",
+        "sample_id": "Mib_aus11766160",
+        "run_accession": [
+          "ERR12405952"
+        ],
+        "BOR": "PR",
+        "PFS": 811,
+        "OS": 1382,
+        "histology": "NEN",
+        "used": "13475420",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#86",
+        "sample_id": "Mib_aus11766192",
+        "run_accession": [
+          "ERR12405976"
+        ],
+        "BOR": "SD",
+        "PFS": 168,
+        "OS": 1088,
+        "histology": "NEN",
+        "used": "9626273",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#35",
+        "sample_id": "Mib_aus11766228",
+        "run_accession": [
+          "ERR12405937"
+        ],
+        "BOR": "PD",
+        "PFS": 37,
+        "OS": 79,
+        "histology": "UGB",
+        "used": "9913209",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#10",
+        "sample_id": "Mib_aus11766258",
+        "run_accession": [
+          "ERR12405918"
+        ],
+        "BOR": "SD",
+        "PFS": 308,
+        "OS": 410,
+        "histology": "GYN",
+        "used": "16572456",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#121",
+        "sample_id": "Mib_aus11766244",
+        "run_accession": [
+          "ERR12406011"
+        ],
+        "BOR": "SD",
+        "PFS": 333,
+        "OS": 671,
+        "histology": "NEN",
+        "used": "10897483",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#89",
+        "sample_id": "Mib_aus11766195",
+        "run_accession": [
+          "ERR12405979"
+        ],
+        "BOR": "SD",
+        "PFS": 290,
+        "OS": 1227,
+        "histology": "NEN",
+        "used": "9972880",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#85",
+        "sample_id": "Mib_aus11766190",
+        "run_accession": [
+          "ERR12405975"
+        ],
+        "BOR": "PD",
+        "PFS": 85,
+        "OS": 607,
+        "histology": "UGB",
+        "used": "11027982",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#67",
+        "sample_id": "Mib_aus11766168",
+        "run_accession": [
+          "ERR12405957"
+        ],
+        "BOR": "PR",
+        "PFS": 410,
+        "OS": 530,
+        "histology": "UGB",
+        "used": "15273375",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#82",
+        "sample_id": "Mib_aus11766187",
+        "run_accession": [
+          "ERR12405972"
+        ],
+        "BOR": "SD",
+        "PFS": 167,
+        "OS": 1182,
+        "histology": "NEN",
+        "used": "11576514",
+        "neg_ctrl": "False"
+      },
+      {
+        "lane_id": "43404_1#114",
+        "sample_id": "Mib_aus11766235",
+        "run_accession": [
+          "ERR12406004"
+        ],
+        "BOR": "SD",
+        "PFS": 58,
+        "OS": 330,
+        "histology": "UGB",
+        "used": "11503316",
+        "neg_ctrl": "False"
+      }
+    ]
+  },
+  "zheng": {
+    "R1_timepoints_TableS3": [
+      0,
+      1,
+      3,
+      6,
+      9,
+      12,
+      18,
+      21,
+      30,
+      33,
+      36,
+      39
+    ],
+    "patient_10002_timepoints_ENA": [
+      0,
+      1,
+      3,
+      6,
+      9,
+      12,
+      18,
+      21,
+      27,
+      30,
+      33,
+      36,
+      39
+    ],
+    "W27_in_TableS3": false,
+    "R1_extra_in_ENA_not_S3": [
+      27
+    ],
+    "R1_in_S3_not_ENA": [],
+    "p10002_runs": [
+      [
+        "SRR8185586",
+        0
+      ],
+      [
+        "SRR8185583",
+        6
+      ],
+      [
+        "SRR8185585",
+        1
+      ],
+      [
+        "SRR8185588",
+        18
+      ],
+      [
+        "SRR8185592",
+        27
+      ],
+      [
+        "SRR8185597",
+        39
+      ],
+      [
+        "SRR8185611",
+        30
+      ],
+      [
+        "SRR8185584",
+        3
+      ],
+      [
+        "SRR8185595",
+        33
+      ],
+      [
+        "SRR8185589",
+        12
+      ],
+      [
+        "SRR8185590",
+        9
+      ],
+      [
+        "SRR8185593",
+        21
+      ],
+      [
+        "SRR8185594",
+        36
+      ]
+    ],
+    "interpretation": "W27 present in ENA patient 10002 but absent from Table S3 R1 label list; consistent with a QC-excluded / not-analysed timepoint. Patient-level R assignment unaffected."
+  }
+}

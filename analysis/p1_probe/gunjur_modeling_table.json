@@ -1,0 +1,44 @@
+{
+  "generated": "2026-12-10",
+  "purpose": "§13.6 次要分析准备：Gunjur 建模元数据（非 HMM 矩阵、非模型结果）",
+  "n_rows": 106,
+  "linkage": {
+    "patient_metadata": 106,
+    "linked_meta_clr": 106,
+    "linked_reads_qc": 106,
+    "linked_closure_map": 106,
+    "run_accession_nonempty": 106
+  },
+  "BOR_dist": {
+    "CR": 4,
+    "PD": 30,
+    "PR": 22,
+    "SD": 29,
+    "cPD": 21
+  },
+  "label_paper_dist": {
+    "NA": 29,
+    "NR": 51,
+    "R": 26
+  },
+  "label_s13_6_dist": {
+    "NR": 80,
+    "R": 26
+  },
+  "missing_clinical": {
+    "ALB": 0,
+    "LDH": 0,
+    "NLR": 0,
+    "PLAT": 0,
+    "ECOG": 0,
+    "antibiotic_use": 0,
+    "PPI_use": 0,
+    "chemo_use": 0,
+    "histology": 0
+  },
+  "input_sha256": {
+    "gj_MOESM3_springer.xlsx": "351889ed0ab92b0526227a779ed0fc54eefe1dc4040e42bb2cd9138c603d483c",
+    "annotation_closure_result.json": "e0b7fc45b9448472ee05fc12df36177947318b523c7aff4d714c5af025bac7dd"
+  },
+  "note": "两套二分类口径并列、未定主口径；SD 在 paper 口径被排除(NA)、在 §13.6 口径并入 NR；未跑任何 HMM/模型/NRI-IDI"
+}

@@ -1,0 +1,5 @@
+﻿pfam_acc	pfam_version	name	bytes	sha256	url	role
+PF00009	PF00009.34	GTP_EFTU	88636	4609b8d1c70f963fb147a5e01e8c9edb0a9a7fb6ca0da78c51199a20007a2106	https://www.ebi.ac.uk/interpro/wwwapi/entry/pfam/PF00009/?annotation=hmm	technical_positive_control
+PF00044	PF00044.32	Gp_dh_N	48200	916b8ef9a1c32eddc35b6b76043165d56af331eaae44ac4a82982805d0a893e5	https://www.ebi.ac.uk/interpro/wwwapi/entry/pfam/PF00044/?annotation=hmm	technical_positive_control
+PF00237	PF00237.26	Ribosomal_L22	49561	7c4de9342f774347c0fd697a3bee1b6929d070fba3fd0f87dc2e91e405757a60	https://www.ebi.ac.uk/interpro/wwwapi/entry/pfam/PF00237/?annotation=hmm	technical_positive_control
+PF04563	PF04563.21	RNA_pol_Rpb2_1	95613	304fad50804d310e4b15ffb3d1bbd3df9929facd85ae35cb9d6f66c8e92046c8	https://www.ebi.ac.uk/interpro/wwwapi/entry/pfam/PF04563/?annotation=hmm	technical_positive_control

@@ -1,0 +1,36 @@
+{
+  "check": "taxonomy PC1 sanity",
+  "PC1_explained_variance_ratio": {
+    "F": 0.175,
+    "G": 0.095,
+    "S": 0.059,
+    "T": 0.064
+  },
+  "PC1_interrank_correlation": {
+    "F-G": 0.888,
+    "F-S": 0.823,
+    "F-T": 0.81,
+    "G-S": 0.946,
+    "G-T": 0.932,
+    "S-T": 0.973
+  },
+  "PC1_vs_response_pointbiserial": {
+    "F": {
+      "r": -0.29,
+      "p": 0.01054
+    },
+    "G": {
+      "r": -0.31,
+      "p": 0.006074
+    },
+    "S": {
+      "r": -0.31,
+      "p": 0.006118
+    },
+    "T": {
+      "r": -0.338,
+      "p": 0.002621
+    }
+  },
+  "interpretation": "高相关解释CI上下限重复(=组成主轴同一信号),非bug;PC1与R显著相关支持taxonomy增量真实;NRI显著与HMM层阴性构成粒度依赖的实证对照"
+}
