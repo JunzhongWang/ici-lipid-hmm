@@ -22,10 +22,10 @@ This repository contains the analysis code, frozen feature panel, result tables,
 
 ## Environment and key parameters
 
-- Python 3.x with standard scientific stack (numpy, pandas, scikit-learn, matplotlib, statsmodels); HMMER3 for gene-family scanning.
+- Python 3.x with numpy 1.26.4, scipy 1.11.4, scikit-learn 1.4.2, openpyxl 3.1.2, pandas, matplotlib, statsmodels; DIAMOND 2.1.9, HMMER 3.4; UHGG uhgp-90 eggNOG catalogue.
 - Primary cohort definition: SD excluded (n=77); sensitivity definition: SD into NR (n=106).
 - Bootstrap: B = 1,000, random seed = 0, stratified by response.
-- Label permutation: B = 20 (resolution floor p = 1/21 = 0.048).
+- Label permutation: B = 5,000 (a 20-permutation pilot reached the p floor 1/21 = 0.048; the count was increased a posteriori to 5,000; seed 0).
 - Two scoring routes: genome projection (route A) and read-level projection (route B).
 - Model versions, exact parameters, random seeds and run identifiers are embedded in the scripts and result JSON.
 

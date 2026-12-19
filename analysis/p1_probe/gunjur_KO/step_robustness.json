@@ -251,218 +251,218 @@
     {
       "cohort": "paper_SD_excluded_MAIN",
       "n": 77,
-      "B_perm": 20,
+      "B_perm": 5000,
       "seed": 0,
       "stratified_by": "histology",
       "features": {
         "F_family": {
           "obs_nri": 0.221,
-          "null_mean": 0.0442,
-          "null_sd": 0.1025,
-          "null_q025": -0.0909,
-          "null_q975": 0.1961,
-          "null_abs_p95": 0.1714,
-          "emp_p_two_sided": 0.0476,
-          "n_perm_ok": 20
+          "null_mean": 0.0636,
+          "null_sd": 0.1084,
+          "null_q025": -0.1429,
+          "null_q975": 0.2727,
+          "null_abs_p95": 0.2468,
+          "emp_p_two_sided": 0.053,
+          "n_perm_ok": 5000
         },
         "G_genus": {
           "obs_nri": 0.299,
-          "null_mean": 0.0675,
-          "null_sd": 0.0677,
-          "null_q025": -0.0526,
-          "null_q975": 0.1838,
-          "null_abs_p95": 0.1468,
-          "emp_p_two_sided": 0.0476,
-          "n_perm_ok": 20
+          "null_mean": 0.0697,
+          "null_sd": 0.0844,
+          "null_q025": -0.0909,
+          "null_q975": 0.2468,
+          "null_abs_p95": 0.2208,
+          "emp_p_two_sided": 0.0046,
+          "n_perm_ok": 5000
         },
         "S_species": {
           "obs_nri": 0.273,
-          "null_mean": 0.0519,
-          "null_sd": 0.0764,
-          "null_q025": -0.0526,
-          "null_q975": 0.1961,
-          "null_abs_p95": 0.1714,
-          "emp_p_two_sided": 0.0476,
-          "n_perm_ok": 20
+          "null_mean": 0.0583,
+          "null_sd": 0.0912,
+          "null_q025": -0.1169,
+          "null_q975": 0.2468,
+          "null_abs_p95": 0.2208,
+          "emp_p_two_sided": 0.008,
+          "n_perm_ok": 5000
         },
         "T_strain": {
           "obs_nri": 0.273,
-          "null_mean": 0.0506,
-          "null_sd": 0.0811,
-          "null_q025": -0.0922,
-          "null_q975": 0.1948,
-          "null_abs_p95": 0.1948,
-          "emp_p_two_sided": 0.0476,
-          "n_perm_ok": 20
+          "null_mean": 0.0652,
+          "null_sd": 0.0868,
+          "null_q025": -0.0909,
+          "null_q975": 0.2468,
+          "null_abs_p95": 0.2208,
+          "emp_p_two_sided": 0.0088,
+          "n_perm_ok": 5000
         },
         "ESLP_A": {
           "obs_nri": 0.091,
-          "null_mean": 0.0857,
-          "null_sd": 0.1261,
-          "null_q025": -0.0922,
-          "null_q975": 0.3299,
-          "null_abs_p95": 0.2312,
-          "emp_p_two_sided": 0.5714,
-          "n_perm_ok": 20
+          "null_mean": 0.0906,
+          "null_sd": 0.1209,
+          "null_q025": -0.1169,
+          "null_q975": 0.3247,
+          "null_abs_p95": 0.2727,
+          "emp_p_two_sided": 0.5649,
+          "n_perm_ok": 5000
         },
         "ESLP_B1": {
           "obs_nri": 0.169,
-          "null_mean": 0.0182,
-          "null_sd": 0.156,
+          "null_mean": 0.0614,
+          "null_sd": 0.1466,
           "null_q025": -0.2208,
-          "null_q975": 0.2727,
-          "null_abs_p95": 0.2727,
-          "emp_p_two_sided": 0.3333,
-          "n_perm_ok": 20
+          "null_q975": 0.3247,
+          "null_abs_p95": 0.2987,
+          "emp_p_two_sided": 0.2725,
+          "n_perm_ok": 5000
         },
         "ESLP_B2": {
           "obs_nri": 0.013,
-          "null_mean": 0.0922,
-          "null_sd": 0.0905,
-          "null_q025": -0.0649,
-          "null_q975": 0.2604,
-          "null_abs_p95": 0.2481,
-          "emp_p_two_sided": 0.9048,
-          "n_perm_ok": 20
+          "null_mean": 0.0714,
+          "null_sd": 0.0869,
+          "null_q025": -0.0909,
+          "null_q975": 0.2468,
+          "null_abs_p95": 0.2208,
+          "emp_p_two_sided": 0.8146,
+          "n_perm_ok": 5000
         },
         "score_KO": {
           "obs_nri": 0.091,
-          "null_mean": 0.0948,
-          "null_sd": 0.0798,
-          "null_q025": -0.0266,
-          "null_q975": 0.2481,
-          "null_abs_p95": 0.2234,
-          "emp_p_two_sided": 0.5238,
-          "n_perm_ok": 20
+          "null_mean": 0.0803,
+          "null_sd": 0.0842,
+          "null_q025": -0.0649,
+          "null_q975": 0.2727,
+          "null_abs_p95": 0.2208,
+          "emp_p_two_sided": 0.3987,
+          "n_perm_ok": 5000
         },
         "NEG_D": {
           "obs_nri": 0.117,
-          "null_mean": 0.0727,
-          "null_sd": 0.0818,
-          "null_q025": -0.0266,
-          "null_q975": 0.2617,
-          "null_abs_p95": 0.2247,
-          "emp_p_two_sided": 0.2381,
-          "n_perm_ok": 20
+          "null_mean": 0.0771,
+          "null_sd": 0.1029,
+          "null_q025": -0.1169,
+          "null_q975": 0.2727,
+          "null_abs_p95": 0.2468,
+          "emp_p_two_sided": 0.3257,
+          "n_perm_ok": 5000
         },
         "RAND_3": {
           "obs_nri": 0.195,
-          "null_mean": 0.0805,
-          "null_sd": 0.1169,
-          "null_q025": -0.0649,
-          "null_q975": 0.3013,
-          "null_abs_p95": 0.2519,
-          "emp_p_two_sided": 0.1905,
-          "n_perm_ok": 20
+          "null_mean": 0.0914,
+          "null_sd": 0.1025,
+          "null_q025": -0.0909,
+          "null_q975": 0.2987,
+          "null_abs_p95": 0.2468,
+          "emp_p_two_sided": 0.1282,
+          "n_perm_ok": 5000
         }
       }
     },
     {
       "cohort": "s13_6_SD_into_NR_SENSITIVITY",
       "n": 106,
-      "B_perm": 20,
+      "B_perm": 5000,
       "seed": 0,
       "stratified_by": "histology",
       "features": {
         "F_family": {
           "obs_nri": 0.226,
-          "null_mean": 0.0906,
-          "null_sd": 0.1444,
-          "null_q025": -0.134,
-          "null_q975": 0.3038,
-          "null_abs_p95": 0.2679,
-          "emp_p_two_sided": 0.2857,
-          "n_perm_ok": 20
+          "null_mean": 0.0735,
+          "null_sd": 0.1422,
+          "null_q025": -0.1698,
+          "null_q975": 0.3208,
+          "null_abs_p95": 0.283,
+          "emp_p_two_sided": 0.1824,
+          "n_perm_ok": 5000
         },
         "G_genus": {
           "obs_nri": 0.283,
-          "null_mean": 0.0547,
-          "null_sd": 0.1202,
-          "null_q025": -0.0962,
-          "null_q975": 0.275,
-          "null_abs_p95": 0.2481,
-          "emp_p_two_sided": 0.0952,
-          "n_perm_ok": 20
+          "null_mean": 0.0614,
+          "null_sd": 0.0902,
+          "null_q025": -0.0943,
+          "null_q975": 0.2453,
+          "null_abs_p95": 0.2075,
+          "emp_p_two_sided": 0.0114,
+          "n_perm_ok": 5000
         },
         "S_species": {
           "obs_nri": 0.283,
-          "null_mean": 0.0953,
-          "null_sd": 0.1133,
-          "null_q025": -0.0953,
-          "null_q975": 0.3245,
-          "null_abs_p95": 0.2528,
-          "emp_p_two_sided": 0.0952,
-          "n_perm_ok": 20
+          "null_mean": 0.0599,
+          "null_sd": 0.1154,
+          "null_q025": -0.1321,
+          "null_q975": 0.2642,
+          "null_abs_p95": 0.2453,
+          "emp_p_two_sided": 0.0252,
+          "n_perm_ok": 5000
         },
         "T_strain": {
           "obs_nri": 0.302,
-          "null_mean": 0.1236,
-          "null_sd": 0.0956,
-          "null_q025": -0.0495,
-          "null_q975": 0.2651,
-          "null_abs_p95": 0.2472,
-          "emp_p_two_sided": 0.0476,
-          "n_perm_ok": 20
+          "null_mean": 0.0738,
+          "null_sd": 0.0912,
+          "null_q025": -0.0943,
+          "null_q975": 0.2458,
+          "null_abs_p95": 0.2264,
+          "emp_p_two_sided": 0.0046,
+          "n_perm_ok": 5000
         },
         "ESLP_A": {
           "obs_nri": 0.019,
-          "null_mean": 0.1245,
-          "null_sd": 0.1325,
-          "null_q025": -0.134,
-          "null_q975": 0.284,
-          "null_abs_p95": 0.266,
-          "emp_p_two_sided": 0.8571,
-          "n_perm_ok": 20
+          "null_mean": 0.0763,
+          "null_sd": 0.1548,
+          "null_q025": -0.1698,
+          "null_q975": 0.3208,
+          "null_abs_p95": 0.3019,
+          "emp_p_two_sided": 0.9198,
+          "n_perm_ok": 5000
         },
         "ESLP_B1": {
           "obs_nri": -0.226,
-          "null_mean": 0.0632,
-          "null_sd": 0.215,
-          "null_q025": -0.2462,
-          "null_q975": 0.3019,
-          "null_abs_p95": 0.3019,
-          "emp_p_two_sided": 0.5238,
-          "n_perm_ok": 20
+          "null_mean": 0.047,
+          "null_sd": 0.1967,
+          "null_q025": -0.2642,
+          "null_q975": 0.3585,
+          "null_abs_p95": 0.3208,
+          "emp_p_two_sided": 0.3405,
+          "n_perm_ok": 5000
         },
         "ESLP_B2": {
           "obs_nri": -0.075,
-          "null_mean": 0.066,
-          "null_sd": 0.0613,
-          "null_q025": -0.0585,
-          "null_q975": 0.142,
-          "null_abs_p95": 0.133,
-          "emp_p_two_sided": 0.619,
-          "n_perm_ok": 20
+          "null_mean": 0.0662,
+          "null_sd": 0.0843,
+          "null_q025": -0.0755,
+          "null_q975": 0.2453,
+          "null_abs_p95": 0.2075,
+          "emp_p_two_sided": 0.5437,
+          "n_perm_ok": 5000
         },
         "score_KO": {
           "obs_nri": 0.0,
-          "null_mean": 0.0689,
-          "null_sd": 0.0652,
-          "null_q025": -0.0377,
-          "null_q975": 0.1608,
-          "null_abs_p95": 0.1519,
+          "null_mean": 0.0635,
+          "null_sd": 0.0693,
+          "null_q025": -0.0566,
+          "null_q975": 0.2075,
+          "null_abs_p95": 0.1887,
           "emp_p_two_sided": 1.0,
-          "n_perm_ok": 20
+          "n_perm_ok": 5000
         },
         "NEG_D": {
           "obs_nri": -0.075,
-          "null_mean": 0.0877,
-          "null_sd": 0.1128,
-          "null_q025": -0.1151,
-          "null_q975": 0.2363,
-          "null_abs_p95": 0.2274,
-          "emp_p_two_sided": 0.8095,
-          "n_perm_ok": 20
+          "null_mean": 0.0598,
+          "null_sd": 0.1122,
+          "null_q025": -0.1509,
+          "null_q975": 0.2642,
+          "null_abs_p95": 0.2453,
+          "emp_p_two_sided": 0.6349,
+          "n_perm_ok": 5000
         },
         "RAND_3": {
           "obs_nri": 0.075,
-          "null_mean": 0.067,
-          "null_sd": 0.071,
-          "null_q025": -0.0486,
-          "null_q975": 0.1896,
-          "null_abs_p95": 0.1717,
-          "emp_p_two_sided": 0.5714,
-          "n_perm_ok": 20
+          "null_mean": 0.0701,
+          "null_sd": 0.0747,
+          "null_q025": -0.0755,
+          "null_q975": 0.2264,
+          "null_abs_p95": 0.2075,
+          "emp_p_two_sided": 0.5385,
+          "n_perm_ok": 5000
         }
       }
     }
@@ -471,37 +471,37 @@
     "paper_SD_excluded_MAIN": {
       "NEG_D": {
         "obs_nri": 0.117,
-        "emp_p": 0.2381
+        "emp_p": 0.3257
       },
       "RAND_3": {
         "obs_nri": 0.195,
-        "emp_p": 0.1905
+        "emp_p": 0.1282
       },
       "ESLP_A_ref": {
         "obs_nri": 0.091,
-        "emp_p": 0.5714
+        "emp_p": 0.5649
       },
       "G_genus_ref": {
         "obs_nri": 0.299,
-        "emp_p": 0.0476
+        "emp_p": 0.0046
       }
     },
     "s13_6_SD_into_NR_SENSITIVITY": {
       "NEG_D": {
         "obs_nri": -0.075,
-        "emp_p": 0.8095
+        "emp_p": 0.6349
       },
       "RAND_3": {
         "obs_nri": 0.075,
-        "emp_p": 0.5714
+        "emp_p": 0.5385
       },
       "ESLP_A_ref": {
         "obs_nri": 0.019,
-        "emp_p": 0.8571
+        "emp_p": 0.9198
       },
       "G_genus_ref": {
         "obs_nri": 0.283,
-        "emp_p": 0.0952
+        "emp_p": 0.0114
       }
     }
   },

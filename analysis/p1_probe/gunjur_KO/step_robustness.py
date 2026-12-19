@@ -13,7 +13,7 @@
   1) 统一评分: lane -> 各模块/粒度样本级评分 (三层共用同一管线)
   2) 质量闸: 重算真实标签点估计NRI, 与 tax_results/step3_results/stepK1_results
      逐位比对, all_match=true 才继续; 否则 raise, 不输出任何结论
-  3) 标签置换: 按 histology 分层, 层内随机打乱 R/NR 标签 20 次(seed=0),
+  3) 标签置换: 按 histology 分层, 层内随机打乱 R/NR 标签 5000 次(seed=0, per-feature re-seed),
      每口径每特征重算 NRI -> 零分布; 经验p(双尾)=(1+#{|null|>=|obs|})/(B+1)
   4) 阴性对照: module D 非脂轴基因集(方案§13.2 "不入评分") + 随机3-family伪集(seed=0),
      走同一投影/评分/建模, 看其 NRI 是否也"显著"
@@ -270,11 +270,11 @@ if not all_match:
     raise RuntimeError("quality gate FAILED: recomputed point NRI != reported; abort before any conclusion")
 
 # ---------------- 标签置换 (扰动Y, 按histology分层) ----------------
-B_PERM = 20
+B_PERM = 5000
 rng = np.random.default_rng(0)
 
 
-def stratified_permute(sub):
+def stratified_permute(sub, rng):
     strata = {}
     for r in sub:
         strata.setdefault(r["histology"], []).append(r)
@@ -294,11 +294,12 @@ for cname, lcol in COHORTS:
     entry = {"cohort": cname, "n": len(sub), "B_perm": B_PERM, "seed": 0,
              "stratified_by": "histology", "features": {}}
     for feat in FEATURES:
+        rng = np.random.default_rng(0)  # per-feature seed, 与 tax_perm_rerun 逐字一致
         _, _, p1 = fit_predict(sub, feat)
         nri_o, idi_o, _, _ = nri_idi(y, p0, p1)
         null = []
         for _ in range(B_PERM):
-            sp = stratified_permute(sub)
+            sp = stratified_permute(sub, rng)
             try:
                 yy, pp0, pp1 = fit_predict(sp, feat)
                 if len(set(yy)) < 2:
