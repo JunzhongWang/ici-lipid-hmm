@@ -35,6 +35,7 @@ This repository contains the analysis code, frozen feature panel, result tables,
 2. Place the public cohort tables/metagenomes as referenced by the scripts in `analysis/`.
 3. Run scripts in `analysis/p1_probe/` in stage order (feature construction → modeling → bootstrap → calibration/DCA → permutation/negative controls).
 4. Regenerate figures from the result JSON; compare against `figures/figures_sources.json` hashes.
+5. If using the Zenodo archived copy (DOI 10.5281/zenodo.25382513) rather than this repository, note that it is deposited as 32 sequential parts (`REPO_ici_lipidHMM_upload.zip.partaa` … `REPO_ici_lipidHMM_upload.zip.partbf`). Rebuild the single ZIP with `cat REPO_ici_lipidHMM_upload.zip.part* > REPO_ici_lipidHMM_upload.zip` before carrying out steps 1–4.
 
 ## Citation and license
 
